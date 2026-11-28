@@ -1,4 +1,4 @@
-const CACHE = "yuex-v57";
+const CACHE = "yuex-v58";
 self.addEventListener("install", (e) => {
   self.skipWaiting();
 });
