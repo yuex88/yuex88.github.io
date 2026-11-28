@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.1.0：首页改大瓷砖菜单（点格子进功能、页内返回）；新增智能诊断（本地扫描生成优化建议、一键执行，冻结建议避开保护名单）；新增发给阳阳看（发送车机报告、拉取阳阳建议逐条确认执行）；修复 Flexus 源更新路径。", "sha256": "0931da03755a9d8d84e90b1cb41242687b162f802573b4474d10e54dda3e65d4", "versionCode": 2, "versionName": "1.1.0"}
+{"apkUrl":"c.apk","changelog":"v1.1.1：首页格子改小（4 列 × 2 行，一屏全显示，不用下滑）。","sha256":"d2459d82c115d71e6f359485cd30e07f4d8d5bf42728ee88fda7231041c498f4","versionCode":3,"versionName":"1.1.1"}
