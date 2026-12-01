@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.2：应用市场新增下载进度页（百分比/已下载量/速度/状态）；安装流程优化（静默安装失败原因可见、系统安装兜底引导）；新增安装包管理（查看本地 APK 并安装）。含此前全部功能。","sha256":"7dd72de90d3f2145aef5bd7ba403a6153b9fb64d75f3ca9f17e9f53c1e72fb95","versionCode":17,"versionName":"1.3.2"}
+{"apkUrl":"c.apk","changelog":"v1.3.3：新增 CarUp VPN 授权一键修复（CarPlay 连接卡在允许 VPN 时用）。含此前全部功能。","sha256":"2aa34c60ede924382d4cddf005b9e35ce0f3776e4c6b7462987ef8612c7ee52a","versionCode":18,"versionName":"1.3.3"}
