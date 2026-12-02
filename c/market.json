@@ -23,17 +23,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/org.breezyweather.png"
   },
   {
-   "name": "Simple Keyboard 输入法",
-   "pkg": "rkr.simplekeyboard.inputmethod",
-   "version": "5.37",
-   "size": 849550,
-   "sha256": "f65175b70ef22695ae32a4af67a30945d071374d5616799681d8b2ae8999aa4a",
-   "category": "输入法",
-   "desc": "超轻量输入法，不占内存",
-   "apkUrl": "http://139.159.246.6/c/apps/simplekeyboard.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/rkr.simplekeyboard.inputmethod.png"
-  },
-  {
    "name": "CarUp CarPlay互联",
    "pkg": "com.carup.car",
    "version": "4.0",
@@ -45,17 +34,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png"
   },
   {
-   "name": "SatStat GPS状态",
-   "pkg": "com.vonglasow.michael.satstat",
-   "version": "3.6.0",
-   "size": 2419870,
-   "sha256": "1bef8f7b7d9c1b4c4a287c7628721c1f8999e5e02a4d154fd625671aa64f6756",
-   "category": "工具",
-   "desc": "看 GPS 卫星信号、定位精度和坐标",
-   "apkUrl": "http://139.159.246.6/c/apps/satstat.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.vonglasow.michael.satstat.png"
-  },
-  {
    "name": "WiFiAnalyzer 信号分析",
    "pkg": "com.vrem.wifianalyzer",
    "version": "3.0.9",
@@ -65,17 +43,6 @@
    "desc": "看周围 WiFi 信号强度和信道，热点连不上时排查用",
    "apkUrl": "http://139.159.246.6/c/apps/wifianalyzer.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.vrem.wifianalyzer.png"
-  },
-  {
-   "name": "GPS Logger 行车轨迹",
-   "pkg": "com.mendhak.gpslogger",
-   "version": "138",
-   "size": 8050208,
-   "sha256": "1d92fd8639dfc0ec210b013a81cc7dc85fc8c73ef521f71b2a08ffa165d4e265",
-   "category": "工具",
-   "desc": "记录行车路线轨迹，可导出 GPX/KML",
-   "apkUrl": "http://139.159.246.6/c/apps/gpslogger.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.mendhak.gpslogger.png"
   }
  ]
 }
