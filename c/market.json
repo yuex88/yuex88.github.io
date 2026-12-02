@@ -23,61 +23,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/app.organicmaps.png"
   },
   {
-   "name": "VLC 视频播放器",
-   "pkg": "org.videolan.vlc",
-   "version": "3.7.2",
-   "size": 48048332,
-   "sha256": "e8ff40c4a1ebc377ec32e22aec69b617c5b25677c1b4735c06b96322257f1aa8",
-   "category": "视频",
-   "desc": "万能视频播放器，本地视频/网络流都能播",
-   "apkUrl": "http://139.159.246.6/c/apps/vlc.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/org.videolan.vlc.png"
-  },
-  {
-   "name": "Vinyl 音乐播放器",
-   "pkg": "com.poupa.vinylmusicplayer",
-   "version": "1.11.0",
-   "size": 8275436,
-   "sha256": "e387f130f269d64334882bc71a4c8610124cf53f8312b91568b0a92cc073cae3",
-   "category": "音乐",
-   "desc": "本地音乐播放器，播车机/U盘里的歌",
-   "apkUrl": "http://139.159.246.6/c/apps/vinyl.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.poupa.vinylmusicplayer.png"
-  },
-  {
-   "name": "RadioDroid 网络电台",
-   "pkg": "net.programmierecke.radiodroid2",
-   "version": "0.86",
-   "size": 10386877,
-   "sha256": "b13088ef0c3a9f12953f82b2a75e5c9d2fdb497dd69c6952240217f7315a779a",
-   "category": "音乐",
-   "desc": "网络电台，全球电台在线听",
-   "apkUrl": "http://139.159.246.6/c/apps/radiodroid.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/net.programmierecke.radiodroid2.png"
-  },
-  {
-   "name": "AntennaPod 播客",
-   "pkg": "de.danoeh.antennapod",
-   "version": "3.11.4",
-   "size": 12295036,
-   "sha256": "8faee459f952e62e5c12be18620911b01c15b5fa0ee67768dcf8ae1e1a68b09c",
-   "category": "音频",
-   "desc": "播客/听书，订阅节目可离线听",
-   "apkUrl": "http://139.159.246.6/c/apps/antennapod.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/de.danoeh.antennapod.png"
-  },
-  {
-   "name": "NewPipe 在线视频",
-   "pkg": "org.schabi.newpipe",
-   "version": "0.27.7",
-   "size": 11907270,
-   "sha256": "d59111e2de0732fe6635ac2ecb42c57827ee56897222d2c19afe38a5b2a5eb60",
-   "category": "视频",
-   "desc": "在线视频播放（YouTube 等，无广告）",
-   "apkUrl": "http://139.159.246.6/c/apps/newpipe.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/org.schabi.newpipe.png"
-  },
-  {
    "name": "Lightning 浏览器",
    "pkg": "acr.browser.lightning",
    "version": "5.1.0",
@@ -120,28 +65,6 @@
    "desc": "文件管理器，支持压缩包/FTP",
    "apkUrl": "http://139.159.246.6/c/apps/amaze.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.amaze.filemanager.png"
-  },
-  {
-   "name": "Voice 有声书",
-   "pkg": "de.ph1b.audiobook",
-   "version": "4.3.3",
-   "size": 4239487,
-   "sha256": "a4ba1a182daeceffa7a8835a75542a6c8e7fbb3cdd89fab0a51a6968d6c9af86",
-   "category": "音频",
-   "desc": "有声书播放器，播本地音频书、断点续播",
-   "apkUrl": "http://139.159.246.6/c/apps/voice.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/de.ph1b.audiobook.png"
-  },
-  {
-   "name": "Simple Gallery 图片查看",
-   "pkg": "com.simplemobiletools.gallery",
-   "version": "5.1.3",
-   "size": 13455532,
-   "sha256": "558012be92645f3a5dd8d5184c2423e23a6e347788a41763cc0d5e83646cf289",
-   "category": "图片",
-   "desc": "相册看图，浏览本地照片",
-   "apkUrl": "http://139.159.246.6/c/apps/gallery.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.simplemobiletools.gallery.png"
   },
   {
    "name": "计算器",
@@ -219,17 +142,6 @@
    "desc": "超轻量输入法，不占内存",
    "apkUrl": "http://139.159.246.6/c/apps/simplekeyboard.apk",
    "iconUrl": "http://139.159.246.6/c/icons/rkr.simplekeyboard.inputmethod.png"
-  },
-  {
-   "name": "Yaacc DLNA投屏",
-   "pkg": "de.yaacc",
-   "version": "2.3.2",
-   "size": 2001933,
-   "sha256": "6686e6107b19b9299a3ae2cdea28f78f0c0f00e555ff9e1d6c0811ac70f16079",
-   "category": "互联",
-   "desc": "DLNA 投屏/媒体共享，手机内容投到车机",
-   "apkUrl": "http://139.159.246.6/c/apps/yaacc.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/de.yaacc.png"
   },
   {
    "name": "CarUp CarPlay互联",
