@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.11：下载断点续传；已装应用的安装包副本自动清理。", "sha256": "dde2e7b1cbf3a33816688c4a957d3292b27c50d1d5338756988dfd2506ea2a90", "versionCode": 26, "versionName": "1.3.11"}
+{"apkUrl": "c.apk", "changelog": "v1.3.12：应用操作补打开/清缓存/清数据（清数据有强确认，保护名单除外）。", "sha256": "418490b505c6b41740c55a0d8fe7f39e19ba9b6d3092d4bd28fd92b479737d8c", "versionCode": 27, "versionName": "1.3.12"}
