@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.7：去掉重复文件、定时清理、大文件、开机启动应用、存储排行；新增屏幕常亮；诊断处理后自动复扫；市场已装应用可直接打开。", "sha256": "64c09d9ba7e50217ebc049dc4eaa408636cc97885cbeb128d9a6d77c1db2133a", "versionCode": 22, "versionName": "1.3.7"}
+{"apkUrl": "c.apk", "changelog": "v1.3.8：去掉屏幕常亮。其余同 v1.3.7。", "sha256": "2c1420ea553280230add063bc08d5bfcbdf8ccd01b3771293ce6506017551961", "versionCode": 23, "versionName": "1.3.8"}
