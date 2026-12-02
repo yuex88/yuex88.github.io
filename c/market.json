@@ -12,17 +12,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/local.airuize.diplaylegacy.png"
   },
   {
-   "name": "Lightning 浏览器",
-   "pkg": "acr.browser.lightning",
-   "version": "5.1.0",
-   "size": 3424126,
-   "sha256": "820f4f9977a20b060b4091db2b35cff8cd360e060f94aa742255c845747a2d7f",
-   "category": "浏览器",
-   "desc": "轻量浏览器，打开快、占内存小",
-   "apkUrl": "http://139.159.246.6/c/apps/lightning.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/acr.browser.lightning.png"
-  },
-  {
    "name": "Breezy Weather 天气",
    "pkg": "org.breezyweather",
    "version": "6.0.12",
@@ -32,39 +21,6 @@
    "desc": "天气预报，界面清爽",
    "apkUrl": "http://139.159.246.6/c/apps/breezy.apk",
    "iconUrl": "http://139.159.246.6/c/icons/org.breezyweather.png"
-  },
-  {
-   "name": "Material Files 文件管理",
-   "pkg": "me.zhanghai.android.files",
-   "version": "1.6.2",
-   "size": 12644795,
-   "sha256": "079edc8fbeea176c3b0d03e1134f38eb010c41dd89e87c908ff8250b6728a330",
-   "category": "工具",
-   "desc": "文件管理器，简洁好用",
-   "apkUrl": "http://139.159.246.6/c/apps/materialfiles.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/me.zhanghai.android.files.png"
-  },
-  {
-   "name": "Amaze 文件管理",
-   "pkg": "com.amaze.filemanager",
-   "version": "3.10",
-   "size": 10182967,
-   "sha256": "aa8512fc3e02f0585dc435628e3d5fdc7af306adae4130155c801fcba4f07639",
-   "category": "工具",
-   "desc": "文件管理器，支持压缩包/FTP",
-   "apkUrl": "http://139.159.246.6/c/apps/amaze.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.amaze.filemanager.png"
-  },
-  {
-   "name": "指南针",
-   "pkg": "com.bobek.compass",
-   "version": "1.12.0",
-   "size": 2434904,
-   "sha256": "02de6e93a09c6b0c6ced9ab96b2981814985ba69d600baa66cd50ee7341b5ad2",
-   "category": "工具",
-   "desc": "指南针，开车看方向",
-   "apkUrl": "http://139.159.246.6/c/apps/compass.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.bobek.compass.png"
   },
   {
    "name": "Simple Keyboard 输入法",
