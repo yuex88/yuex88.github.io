@@ -56,61 +56,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/com.amaze.filemanager.png"
   },
   {
-   "name": "计算器",
-   "pkg": "com.simplemobiletools.calculator",
-   "version": "5.10.2",
-   "size": 7295194,
-   "sha256": "536450b439b8042d775c275843c3657e1819d32989b2599e5fe7d551ccb078e5",
-   "category": "工具",
-   "desc": "简洁计算器",
-   "apkUrl": "http://139.159.246.6/c/apps/calculator.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.simplemobiletools.calculator.png"
-  },
-  {
-   "name": "时钟",
-   "pkg": "com.simplemobiletools.clock",
-   "version": "5.6.0",
-   "size": 7038183,
-   "sha256": "91f449e2290552b714cab1dd3e348ba19c83be04f585d521a556ac2512478fda",
-   "category": "工具",
-   "desc": "时钟/闹钟/秒表",
-   "apkUrl": "http://139.159.246.6/c/apps/clock.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.simplemobiletools.clock.png"
-  },
-  {
-   "name": "Etar 日历",
-   "pkg": "ws.xsoh.etar",
-   "version": "1.0.47",
-   "size": 7512763,
-   "sha256": "3691efb25cbe613d4142a52b4555af507ca45d61fd9b8385bda27355229f0190",
-   "category": "工具",
-   "desc": "日历，查看日程",
-   "apkUrl": "http://139.159.246.6/c/apps/etar.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/ws.xsoh.etar.png"
-  },
-  {
-   "name": "Notally 记事本",
-   "pkg": "com.omgodse.notally",
-   "version": "6.2",
-   "size": 1883907,
-   "sha256": "545050cd6da0d5ab2b6a3c7c73e8ca26b4de8225db948fa6eb630512ffb0eb56",
-   "category": "工具",
-   "desc": "记事本，快速记事",
-   "apkUrl": "http://139.159.246.6/c/apps/notally.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.omgodse.notally.png"
-  },
-  {
-   "name": "Document Viewer 文档阅读",
-   "pkg": "org.sufficientlysecure.viewer",
-   "version": "2.8.2",
-   "size": 8975110,
-   "sha256": "5fed92a27b2b4238e2f29a9bb73e5058d4fdd8d5d0c2d5f1d31c65a6cde70a0e",
-   "category": "工具",
-   "desc": "PDF/EPUB 文档阅读",
-   "apkUrl": "http://139.159.246.6/c/apps/docviewer.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/org.sufficientlysecure.viewer.png"
-  },
-  {
    "name": "指南针",
    "pkg": "com.bobek.compass",
    "version": "1.12.0",
