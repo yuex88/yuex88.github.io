@@ -12,17 +12,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/local.airuize.diplaylegacy.png"
   },
   {
-   "name": "Breezy Weather 天气",
-   "pkg": "org.breezyweather",
-   "version": "6.0.12",
-   "size": 15905735,
-   "sha256": "7285a37774ea1db53bc8d6bf46861ce8467315fa77b4d7f66b5ecff7b9c9125f",
-   "category": "天气",
-   "desc": "天气预报，界面清爽",
-   "apkUrl": "http://139.159.246.6/c/apps/breezy.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/org.breezyweather.png"
-  },
-  {
    "name": "CarUp CarPlay互联",
    "pkg": "com.carup.car",
    "version": "4.0",
@@ -32,17 +21,6 @@
    "desc": "iPhone 有线/无线 CarPlay 连安卓车机，先检测再连接",
    "apkUrl": "http://139.159.246.6/c/apps/carup.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png"
-  },
-  {
-   "name": "WiFiAnalyzer 信号分析",
-   "pkg": "com.vrem.wifianalyzer",
-   "version": "3.0.9",
-   "size": 2770401,
-   "sha256": "ff168d52941e276e54d9ef5bff5fedf8902712056e4d72a4a2737b12e366082b",
-   "category": "工具",
-   "desc": "看周围 WiFi 信号强度和信道，热点连不上时排查用",
-   "apkUrl": "http://139.159.246.6/c/apps/wifianalyzer.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.vrem.wifianalyzer.png"
   }
  ]
 }
