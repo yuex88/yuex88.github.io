@@ -21,17 +21,6 @@
    "desc": "iPhone 有线/无线 CarPlay 连安卓车机，先检测再连接",
    "apkUrl": "http://139.159.246.6/c/apps/carup.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png"
-  },
-  {
-   "name": "网易云音乐",
-   "pkg": "com.netease.cloudmusic",
-   "version": "7.3.20",
-   "size": 103104550,
-   "sha256": "b9d98d2661c8f947c7ec2d3bc3da560ced11fd85b560ad8e553be2e8d8a786d2",
-   "category": "音乐",
-   "desc": "网易云音乐（安卓5.1可装的旧版7.3.20）",
-   "apkUrl": "http://139.159.246.6/c/apps/cloudmusic.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.netease.cloudmusic.png"
   }
  ]
 }
