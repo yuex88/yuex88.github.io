@@ -122,17 +122,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/com.amaze.filemanager.png"
   },
   {
-   "name": "Vanilla Music 本地音乐",
-   "pkg": "ch.blinkenlights.android.vanilla",
-   "version": "1.1.0",
-   "size": 2421182,
-   "sha256": "211dad841b6f582566ca978b77d5f511b723a861a0ff8c1f084a3f0b5c8307f8",
-   "category": "音乐",
-   "desc": "超轻量本地音乐播放器，播U盘/车机里的歌",
-   "apkUrl": "http://139.159.246.6/c/apps/vanilla.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/ch.blinkenlights.android.vanilla.png"
-  },
-  {
    "name": "Voice 有声书",
    "pkg": "de.ph1b.audiobook",
    "version": "4.3.3",
@@ -142,39 +131,6 @@
    "desc": "有声书播放器，播本地音频书、断点续播",
    "apkUrl": "http://139.159.246.6/c/apps/voice.apk",
    "iconUrl": "http://139.159.246.6/c/icons/de.ph1b.audiobook.png"
-  },
-  {
-   "name": "Just Player 视频播放器",
-   "pkg": "com.brouken.player",
-   "version": "0.180",
-   "size": 41813622,
-   "sha256": "ba3488a45c77245c2a91daa5147e0a733ae8b32228a4b4c1860dd74b4b828552",
-   "category": "视频",
-   "desc": "本地视频播放器，支持字幕和网络流",
-   "apkUrl": "http://139.159.246.6/c/apps/justplayer.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.brouken.player.png"
-  },
-  {
-   "name": "OsmAnd~ 离线导航",
-   "pkg": "net.osmand.plus",
-   "version": "4.0.9",
-   "size": 98761094,
-   "sha256": "37d2e3170b9b45ac6d163b4f71f920f74ad0052771e4ff81e920d3c3b811eff1",
-   "category": "导航",
-   "desc": "离线地图导航，地图包下好没网也能导航（体积大）",
-   "apkUrl": "http://139.159.246.6/c/apps/osmand.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/net.osmand.plus.png"
-  },
-  {
-   "name": "SmartCookieWeb 浏览器",
-   "pkg": "com.cookiegames.smartcookie",
-   "version": "16.3",
-   "size": 5838938,
-   "sha256": "32adeedba1875a0fd4daef7429aadbce8bd3242ec811d51fc7f6160a2070d5a5",
-   "category": "浏览器",
-   "desc": "轻量浏览器，带广告拦截",
-   "apkUrl": "http://139.159.246.6/c/apps/smartcookie.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.cookiegames.smartcookie.png"
   },
   {
    "name": "Simple Gallery 图片查看",
@@ -254,17 +210,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/com.bobek.compass.png"
   },
   {
-   "name": "二维码扫描",
-   "pkg": "com.google.zxing.client.android",
-   "version": "4.7.8",
-   "size": 771339,
-   "sha256": "2ed4c2661ed0e2e56b2980d59291dacd58040d219cb7e83b3f6db1102d2ed483",
-   "category": "工具",
-   "desc": "扫二维码/条形码",
-   "apkUrl": "http://139.159.246.6/c/apps/barcode.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.google.zxing.client.android.png"
-  },
-  {
    "name": "Simple Keyboard 输入法",
    "pkg": "rkr.simplekeyboard.inputmethod",
    "version": "5.37",
@@ -298,17 +243,6 @@
    "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png"
   },
   {
-   "name": "AndrOBD 车辆诊断",
-   "pkg": "com.fr3ts0n.ecu.gui.androbd",
-   "version": "2.7.10",
-   "size": 2411076,
-   "sha256": "71d3cecd69b644da81682d95fd0030caad4ce90227859236486250d885f2d67e",
-   "category": "工具",
-   "desc": "连蓝牙 OBD 盒子读故障码、看转速水温油耗（需 OBD 蓝牙适配器）",
-   "apkUrl": "http://139.159.246.6/c/apps/androbd.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.fr3ts0n.ecu.gui.androbd.png"
-  },
-  {
    "name": "SatStat GPS状态",
    "pkg": "com.vonglasow.michael.satstat",
    "version": "3.6.0",
@@ -318,28 +252,6 @@
    "desc": "看 GPS 卫星信号、定位精度和坐标",
    "apkUrl": "http://139.159.246.6/c/apps/satstat.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.vonglasow.michael.satstat.png"
-  },
-  {
-   "name": "KDE Connect 手机互联",
-   "pkg": "org.kde.kdeconnect_tp",
-   "version": "1.34.4",
-   "size": 8385716,
-   "sha256": "28f08879841b1adfb6351ea405a97a3e13c776e9d4e81d0b92d512ebce6864e7",
-   "category": "互联",
-   "desc": "手机和车机互联：传文件、同步通知、远程输入（手机装同款 App）",
-   "apkUrl": "http://139.159.246.6/c/apps/kdeconnect.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/org.kde.kdeconnect_tp.png"
-  },
-  {
-   "name": "LocalSend 传文件",
-   "pkg": "org.localsend.localsend_app",
-   "version": "1.17.0",
-   "size": 17127455,
-   "sha256": "69559800fcbd27d85929725492cfe5dba3f9627dec196f53312bbb3a0691466c",
-   "category": "互联",
-   "desc": "同一 WiFi 下手机和车机互传文件（手机装同款 App）",
-   "apkUrl": "http://139.159.246.6/c/apps/localsend.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/org.localsend.localsend_app.png"
   },
   {
    "name": "WiFiAnalyzer 信号分析",
