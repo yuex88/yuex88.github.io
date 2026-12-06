@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.20：安装改稳（pm install 先不带 -d，降级才补试）＋诊断接高德（9.x 或缓存超 200MB 时体检出格子，点执行进高德专区处理）。","sha256":"9470177ccd175c9e5ec9d20c02c21ed4e4545c25e57646b3abed2daabe80181e","versionCode":35,"versionName":"1.3.20"}
+{"apkUrl":"c.apk","changelog":"v1.3.21：体检深挖修 3 项——清缓存建议去重（缓存大＋存储紧不再出两个同名格子）；CarUp VPN 建议不再常驻（appops 实测已授权就不再报）；高德多版本共存时不再漏报。","sha256":"67f2fc575b8a15c0c834f9486651b6cc1b6f0fd9d5268ec24ddbd4a5a01c6fcd","versionCode":36,"versionName":"1.3.21"}
