@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.22：一键修复断网第 4 步验证改走 root ps（之前用 getRunningAppProcesses 在 5.1 上永远验不到高德），最多等 10 秒。","sha256":"0f9b80d4dfc82dcd0b1846170de00af63a00eced859448d8215a381e33f3c411","versionCode":37,"versionName":"1.3.22"}
+{"apkUrl":"c.apk","changelog":"v1.3.23：全方面体检——开机服务改 START_STICKY（等待期被杀也能重跑）＋开机自动校时结果记一笔并显示在开关旁。","sha256":"72b931d935d0aaa244290a49f4cdb67a13b3c91772b4da035f8ba25fd274182b","versionCode":38,"versionName":"1.3.23"}
