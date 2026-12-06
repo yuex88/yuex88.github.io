@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.21：体检深挖修 3 项——清缓存建议去重（缓存大＋存储紧不再出两个同名格子）；CarUp VPN 建议不再常驻（appops 实测已授权就不再报）；高德多版本共存时不再漏报。","sha256":"67f2fc575b8a15c0c834f9486651b6cc1b6f0fd9d5268ec24ddbd4a5a01c6fcd","versionCode":36,"versionName":"1.3.21"}
+{"apkUrl":"c.apk","changelog":"v1.3.22：一键修复断网第 4 步验证改走 root ps（之前用 getRunningAppProcesses 在 5.1 上永远验不到高德），最多等 10 秒。","sha256":"0f9b80d4dfc82dcd0b1846170de00af63a00eced859448d8215a381e33f3c411","versionCode":37,"versionName":"1.3.22"}
