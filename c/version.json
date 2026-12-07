@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.28：图标缓存不再离页就清、进页秒显；市场清单两源并行拉取、先到先用，热点弱时刷新更快。","sha256":"7063b71630e5dca78744a0a8789de2683f912a131dacede6aa29a66f0c2a763c","versionCode":43,"versionName":"1.3.28"}
+{"apkUrl":"c.apk","changelog":"v1.3.29：新增「CarUp 急救」页（首页第 8 格）——一键强制停止 CarUp 并关掉开机自启，治点桌面别的软件也被 CarUp 盖住；可恢复自启、可打开 CarUp。","sha256":"8ee45c31a34dc13f46c084fd742f2486afb54470dc27d00a990e02bf950c43ec","versionCode":44,"versionName":"1.3.29"}
