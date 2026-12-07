@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.29：新增「CarUp 急救」页（首页第 8 格）——一键强制停止 CarUp 并关掉开机自启，治点桌面别的软件也被 CarUp 盖住；可恢复自启、可打开 CarUp。","sha256":"8ee45c31a34dc13f46c084fd742f2486afb54470dc27d00a990e02bf950c43ec","versionCode":44,"versionName":"1.3.29"}
+{"apkUrl":"c.apk","changelog":"v1.3.30：按 GKUI19 实测改，不再依赖系统设置——新增「开机自动阻止 CarUp 自启」开关（默认开）：每次开机 30 秒后自动检查，CarUp 开机接收器还开着就强制停止并关掉它；插线用 CarPlay 时不强制停止。","sha256":"9ad265a6d78d54bad758c25513fcace3e37f52e1302198dfabb9a4415871b643","versionCode":45,"versionName":"1.3.30"}
