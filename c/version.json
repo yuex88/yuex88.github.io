@@ -1,1 +1,1 @@
-{"apkUrl":"c.apk","changelog":"v1.3.33：深挖优化——应用管理补「强制停止」（划不了后台也能停卡住的应用）；开机阻止 CarUp 自启提前到第一件事；监控视频下载到期真生效、可并行下载；扫描更快；安装包从 513KB 瘦到 292KB，更新下载更快。","sha256":"bcea5c05b8272e56ec860c0f227ee0771095dc6423c7f1285e92a553c178e425","versionCode":48,"versionName":"1.3.33"}
+{"apkUrl":"c.apk","changelog":"v1.3.34：继续优化——智能诊断实测运行中应用，正在用的不再提议冻结；缓存统计更准；自启开关更快；图标加载更省内存、不重复加载。","sha256":"df7483f77a541c8d557f1efcce52104f036e66296e72eaac1c09f5a13f12e6bb","versionCode":49,"versionName":"1.3.34"}
