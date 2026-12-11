@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.77：边角深挖修复——root命令串行防并发、root现测不假报、节流改单调钟防校时跳变误判、失败与空状态分开、原始异常不上屏、市场失败可点重试、触控与禁用态修正。", "sha256": "3175935d3daf1d408ca71b21ecd1a985746bf155d836fbcee07caa6b65631602", "versionCode": 92, "versionName": "1.3.77"}
+{"apkUrl": "c.apk", "changelog": "v1.3.78：低项打包清——存储分析至少标注逐行落标、缓存口径对账与残留过滤、高德通道定论认最近试的、还原无root如实报跳过、动画标题随状态、旧键清理、自动入口被占补跑。", "sha256": "a64390b0ab6012ab6450d88d68c50f871fb59765fea7116413f986e10ae1b5eb", "versionCode": 93, "versionName": "1.3.78"}
