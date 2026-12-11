@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.103：heavy 完成回调令牌化（迟到回调不误放锁）、开机 CarUp 补停前重查 USB、QUICKBOOT 强制迟到口径、开机清缓存 drop_caches 独立记账+分批总时限、报告打码补漏、Diag 高德日志口径等多项。", "sha256": "9a2ad722aecf2819d5fe89439830bb0568f7a19d17da4dfba1c0f0d54f0f4712", "versionCode": 118, "versionName": "1.3.103"}
+{"apkUrl": "c.apk", "changelog": "v1.3.104：存量低项+回归修复（killtree三态、writer收尾、文件页安装身份复验、市场未知态、quickboot复位、CarUp强停重查、视频ino分来源、serve绑清单、报告打码门控等）。", "sha256": "62895085f9e7f6cfc67226cc5700b2771b91faeb8b396da266aa4b36a12ffe5a", "versionCode": 119, "versionName": "1.3.104"}
