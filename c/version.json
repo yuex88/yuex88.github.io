@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.73：深挖续轮——报告多节修复（安卓5.1兼容）+分区探针、视频原厂AvmDvr匹配与软链扫描修复、诊断人话化、校时总预算与进度、root超时杀进程树、记账与锁修复。", "sha256": "0614f41e6dfd242ee1dc10bad82e7d6d1d64052b016e6bc14fdf74fb6a9fad62", "versionCode": 88, "versionName": "1.3.73"}
+{"apkUrl": "c.apk", "changelog": "v1.3.74：视频按原厂NOR_文件名模式全盘找+AvmDvr进程/挂载探针（先开行车记录仪再扫）；开机自动校准默认开（升级自动置开、可手动关）；安装狮入保护名单；高德判定改实测数据（不凭版本号）；下载锁/更新弹窗/瓷砖图/触控区修复。", "sha256": "124b763d3d9b7cd5f8b4307426c9bcdfc2930b85cc070edd1e32f49185e371b6", "versionCode": 89, "versionName": "1.3.74"}
