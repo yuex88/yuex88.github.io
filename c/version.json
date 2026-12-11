@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.123：防重入代次令牌、root复验顺延+等锁心跳、报告长点分键/顶层打码、视频身份dev/ctime全路、还原点不完整明示等。", "sha256": "6244099c4896beb5b5412439e9bbfd0240f0f2f48f06ef4b5401a7b745adc813", "versionCode": 138, "versionName": "1.3.123"}
+{"apkUrl": "c.apk", "changelog": "v1.3.124：zram改768MB（旧512自动重设）；修root批量删除语法、五路防重入卡死、报告空格键名打码与卡死兜底、清缓存部分完成记账等。", "sha256": "9a8727a98740dcf836f8e61ab2dd84e75d82807d4fc025a6358b3282d0a5fb72", "versionCode": 139, "versionName": "1.3.124"}
