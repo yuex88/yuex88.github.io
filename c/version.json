@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.75：视频页改实话引导（原厂录像在副驾驶座椅下主机SD卡，取卡插车机U口再扫）；高德缓存du实测、logcat判定收紧、DNS有界；更新弹窗复位；NOR模式收紧。", "sha256": "f24120234201b8ed7e6b8560b74f1e95ecade2eeef8f058ddb20a8e12b4f89eb", "versionCode": 90, "versionName": "1.3.75"}
+{"apkUrl": "c.apk", "changelog": "v1.3.76：一致性深挖修复——CarUp恢复自启同步关自动阻止、高德选包统一、应用面板CarUp/日程带锁、一键加速不再全清缓存、缓存全选排除保护应用、视频诊断文案对齐、报告settings直读修复。", "sha256": "a2c0b2a53032eba40713403c4c7ec993c195b75094fbafeac7c7212258a0e036", "versionCode": 91, "versionName": "1.3.76"}
