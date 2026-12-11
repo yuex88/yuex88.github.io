@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.89：深挖续轮修复——清缓存不假成功、报告不完整不报满分+打码补漏、还原点序号防丢、shell pid 防伪造、校时取消语义等多项边角。", "sha256": "96c3939d97bd993b77c6931dd5e85c3f504e4e5d0859d4baf3721742b76c7b17", "versionCode": 104, "versionName": "1.3.89"}
+{"apkUrl": "c.apk", "changelog": "v1.3.90：深挖续轮——诊断90秒总预算与未测不报满分、报告节内预算与截断标记、高德三态与解冻、APK备份校验与备份失败二次确认、软链与find语义等多项边角。", "sha256": "499ab359c1c1256c28c5e96fa04b896ea83f14ece8d30b4af16ab9af7d4c8580", "versionCode": 105, "versionName": "1.3.90"}
