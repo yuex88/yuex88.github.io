@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.130：深挖第6/10轮，报告跨行/未闭合打码、高德截断实测、自更新内网拦截、残留哈希、开机校时等锁预算、恢复批量预算等。", "sha256": "08f2aa557ac8bde03b12a7cb8b1e98623646e00b167bf63e0b68ec42fa5ac28a", "versionCode": 145, "versionName": "1.3.130"}
+{"apkUrl": "c.apk", "changelog": "v1.3.131：深挖第7/10轮，残留空哈希、恢复预算、报告跨行打码、zram带预算、视频副本内部目录、市场缓存TTL/版本地板等。", "sha256": "b7b49dc0bd69fa2b5cb70adbf5be3a972e6938473146b4ad53b1cf901d8c5f92", "versionCode": 146, "versionName": "1.3.131"}
