@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.132：深挖第8/10轮，还原点小开关不建只批量前建+只留最近3个、报告打码补漏、SSRF重定向/DNS校验、zram宽限封顶、视频旧副本清理等。", "sha256": "ee0e77d7b7cbbc5eb5b153c77c6cf41585fa690ca318857feceb981bfb1e67f3", "versionCode": 147, "versionName": "1.3.132"}
+{"apkUrl": "c.apk", "changelog": "v1.3.133：深挖第9/10轮，报告新键同步自由文本打码、视频副本不互删、恢复目标点保护、无变更不建还原点、SSRF IPv6/DNS有界、意图推进复核、清单sha透传等。", "sha256": "65cead651ba9d735a65e0565edb25a1ebe1654fbb5448c0eaae3db13571083e5", "versionCode": 148, "versionName": "1.3.133"}
