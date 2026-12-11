@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.106：深挖续轮（下载中断保留续传、root未测三态、quickboot补跑/阶段重判、视频ino复核、报告打码补漏、还原/自启/软链跳过明示等）。", "sha256": "aac3a35aa39b862c6eebb4626ea8308b2aa0c1707d1ccd8e949e8fbf7c364f07", "versionCode": 121, "versionName": "1.3.106"}
+{"apkUrl": "c.apk", "changelog": "v1.3.108：深挖续轮（报告XML打码兜底补漏、清缓存软链披露全分支、建议截断文案对齐、还原偏好回滚、异常不报完成、精简防重入、下载HTTP码明示、视频旧码残留、高德确证状态不吞、备份软链漏口、空label未知、root短预算垫片、视频别名合并等）。", "sha256": "5702c0ebde2ed940648e12dfc313ed0d889f8f66324b3b46dffbbdd191324a43", "versionCode": 123, "versionName": "1.3.108"}
