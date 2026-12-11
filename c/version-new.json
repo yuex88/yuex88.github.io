@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.104：存量低项+回归修复（killtree三态、writer收尾、文件页安装身份复验、市场未知态、quickboot复位、CarUp强停重查、视频ino分来源、serve绑清单、报告打码门控等）。", "sha256": "62895085f9e7f6cfc67226cc5700b2771b91faeb8b396da266aa4b36a12ffe5a", "versionCode": 119, "versionName": "1.3.104"}
+{"apkUrl": "c.apk", "changelog": "v1.3.105：深挖续轮（市场快照成对/点按拦截、意图队列自愈、文件页sha原子快照、CarUp补停唤醒重查、quickboot补跑、手动清缓存中间软链、未知三态、下载时限、报告打码补漏等）。", "sha256": "26634e049228a7e27122d6f23e47328bc5496fa3fe750afef6819f5ec52ab7a9", "versionCode": 120, "versionName": "1.3.105"}
