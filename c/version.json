@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.126：残留取消不自动执行、高德点击不卡、市场签名内置钉死、报告打码防卡死、开机清理不假成功、zram大小明示等。", "sha256": "f662230bf34a761420c20e39144938a12e4ded2bd78be335d8227866672b993d", "versionCode": 141, "versionName": "1.3.126"}
+{"apkUrl": "c.apk", "changelog": "v1.3.127：深挖第3/10轮，更新弹窗不复活、高德状态未测明示、报告打码长键不漏、du标记不误判、校时监听防泄漏等。", "sha256": "2181837c43e916ae55a667d87472d3d6bde1b8d437cfb1189cf81ee0d42627d3", "versionCode": 142, "versionName": "1.3.127"}
