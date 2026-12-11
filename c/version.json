@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.84：高德通道无效不再误判定论；诊断采集失败不报满分；视频未扫全如实报；还原真变化才计数；报告打码补漏；清缓存口径统一；自启开关认组件状态；su探针吃预算不反复弹授权；多项竞态与边角修复。", "sha256": "fdb572627dfdcf437b080c3cb20973e68434e38cac9c97c2cb0eebe8cb25f028", "versionCode": 99, "versionName": "1.3.84"}
+{"apkUrl": "c.apk", "changelog": "v1.3.85：回归复扫修复——重操作锁不误放、缓存截断检查生效、视频扫全判定准确、诊断缓存口径对齐、CarUp自启回读准确、root授权失效自愈、报告打码补漏等多项边角。", "sha256": "847a566f13105b84991deb9f4b42b293176f6adaf5a4d3b76a8cb4777dda5e2a", "versionCode": 100, "versionName": "1.3.85"}
