@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.105：深挖续轮（市场快照成对/点按拦截、意图队列自愈、文件页sha原子快照、CarUp补停唤醒重查、quickboot补跑、手动清缓存中间软链、未知三态、下载时限、报告打码补漏等）。", "sha256": "26634e049228a7e27122d6f23e47328bc5496fa3fe750afef6819f5ec52ab7a9", "versionCode": 120, "versionName": "1.3.105"}
+{"apkUrl": "c.apk", "changelog": "v1.3.106：深挖续轮（下载中断保留续传、root未测三态、quickboot补跑/阶段重判、视频ino复核、报告打码补漏、还原/自启/软链跳过明示等）。", "sha256": "aac3a35aa39b862c6eebb4626ea8308b2aa0c1707d1ccd8e949e8fbf7c364f07", "versionCode": 121, "versionName": "1.3.106"}
