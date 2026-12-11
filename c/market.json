@@ -9,7 +9,8 @@
    "category": "互联",
    "desc": "手机投屏互联（老车机专用版）",
    "apkUrl": "http://139.159.246.6/c/apps/diplay.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/local.airuize.diplaylegacy.png"
+   "iconUrl": "http://139.159.246.6/c/icons/local.airuize.diplaylegacy.png",
+   "versionCode": 37
   },
   {
    "name": "CarUp CarPlay互联",
@@ -20,7 +21,8 @@
    "category": "互联",
    "desc": "iPhone 有线/无线 CarPlay 连安卓车机，先检测再连接",
    "apkUrl": "http://139.159.246.6/c/apps/carup.apk",
-   "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png"
+   "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png",
+   "versionCode": 85
   }
  ]
 }
