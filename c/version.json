@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.100：回归复扫修复——还原点哈希旧点真救回、无 root 还原手动安装修复、Download 不误删用户文件、文件页明示已装版本、VIN 打码与视频/清缓存口径统一等多项。", "sha256": "8c10fbd17419eea103d4201323ae2c33772ea5ab04fab4edfa2f82220048d0bf", "versionCode": 115, "versionName": "1.3.100"}
+{"apkUrl": "c.apk", "changelog": "v1.3.101：回归复扫修复——高德崩溃/强停真测（events 缓冲）、报告驼峰/车辆标识打码、开机清理软链拦截、SNTP 串话包继续等、意图残留复位、网格性能、自启异常回滚、慢滴漏时限、PM 三态等多项。", "sha256": "8fa76a3f2d44da640f5c0c740c85fc4cc61e31da358a83c6e34a4f06ee9d008b", "versionCode": 116, "versionName": "1.3.101"}
