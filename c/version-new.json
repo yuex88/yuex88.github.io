@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.125：弹窗不叠盖、残留安装/卸载不丢失、root复验更严、报告打码防卡死、zram重设失败回滚、存储分析同分区修正等。", "sha256": "f16fb7efccf1da6f660967f801d4705c9f84944dbc8c3a4fd0761261eb60e134", "versionCode": 140, "versionName": "1.3.125"}
+{"apkUrl": "c.apk", "changelog": "v1.3.126：残留取消不自动执行、高德点击不卡、市场签名内置钉死、报告打码防卡死、开机清理不假成功、zram大小明示等。", "sha256": "f662230bf34a761420c20e39144938a12e4ded2bd78be335d8227866672b993d", "versionCode": 141, "versionName": "1.3.126"}
