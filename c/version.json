@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.120：市场新装签名锚（清单 certSha256、安装前签名比对、缺失/不符拒装）+回归修复（开机补跑封顶、视频副本身份、下载锁、报告打码、RootShell 复验等）。", "sha256": "e47671cae06bc8e0e1b78d3c6c89db1a8a0e7ba67e819a4d0f4240e6d5d0329c", "versionCode": 135, "versionName": "1.3.120"}
+{"apkUrl": "c.apk", "changelog": "v1.3.121：深挖续轮（报告点分键/差集打码、RootShell强制复验、视频零身份副本、双源快速失败、清缓存看门狗、开机CarUp带预算、恢复软预算等）。", "sha256": "89a89286e293f121a02d621816450df782152c3bbc57f594bf771c7b52f34cda", "versionCode": 136, "versionName": "1.3.121"}
