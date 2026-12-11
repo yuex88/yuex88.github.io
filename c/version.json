@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.110：深挖续轮（报告打码深度计数/多行标签、开机late阶段内复判、视频ino来源路径/副本标记ino、批量失败不报完成、建议截断计数、root未测三态、意图队列逐代码、还原回滚CAS、zram三态等）。", "sha256": "69bbcd67788a685d9dc354bd2ed27602168478cd09fa4b2b8af533f124857e44", "versionCode": 125, "versionName": "1.3.110"}
+{"apkUrl": "c.apk", "changelog": "v1.3.111：深挖续轮（报告打码深度/CDATA/引号门控/词表差集、heavy迟到不并发、Diag DNS有界池/高德主包禁用、开机校时清理不冒充唤醒、视频未扫全/ino来源、boost清缓存口径、精简不叠框、批量note/校时未确认等）。", "sha256": "e930f4aa4d6edfeefc5716fcfebe405220ceadee619b9404413d5dd3e2a4f4ef", "versionCode": 126, "versionName": "1.3.111"}
