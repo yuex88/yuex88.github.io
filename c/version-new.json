@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.122：busy全令牌化（重复终局不偷加载圈）+静态防重入销毁复位、报告点分键打码、视频卷根守卫/Range完成、恢复预算跳过安装、CarUp回读记账等。", "sha256": "35c456d51831876afd073ae13f408a28095d9945ffa3506b921d56990f175945", "versionCode": 137, "versionName": "1.3.122"}
+{"apkUrl": "c.apk", "changelog": "v1.3.123：防重入代次令牌、root复验顺延+等锁心跳、报告长点分键/顶层打码、视频身份dev/ctime全路、还原点不完整明示等。", "sha256": "6244099c4896beb5b5412439e9bbfd0240f0f2f48f06ef4b5401a7b745adc813", "versionCode": 138, "versionName": "1.3.123"}
