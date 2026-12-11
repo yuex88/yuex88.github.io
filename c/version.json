@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.86：回归复扫修复——root授权探针更稳、开机失败提示可见、清缓存口径统一、诊断测不到不假报干净、开机清理记账、报告打码补漏、视频扫全结论更准等多项边角。", "sha256": "a140c0cff48942975c7f15da6fbfa54d333805e17127e77155d6dea327999c0d", "versionCode": 101, "versionName": "1.3.86"}
+{"apkUrl": "c.apk", "changelog": "v1.3.87：深挖续轮修复——后台任务异常不再永久卡死、视频传输身份复核防传错段、校时归属竞态、动画/zram/缓存未知不假报、报告打码补漏等多项边角。", "sha256": "49b9de8ea124a56ebdf2ad934bd3e7c95924893445391adcb235348d04f6582f", "versionCode": 102, "versionName": "1.3.87"}
