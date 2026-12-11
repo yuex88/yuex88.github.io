@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.81：校时取消文案与取时超时钳制；重操作锁无令牌释放不误放；视频服务删除模式下载守卫、HEAD/Range/If-Range边角与慢连接截止。", "sha256": "fa2547c42a875f385e060f5827dc305b8c2a3d73c7e409992bb2e8bc9c32d642", "versionCode": 96, "versionName": "1.3.81"}
+{"apkUrl": "c.apk", "changelog": "v1.3.82：报告打码补漏（Bearer/带前缀键/passphrase/android_id/UUID）；原厂记录应用入保护名单、开机 CarUp 自启已关也查运行；视频多段副本不互删、批量删除可中途停；校时本就接近不假报写入；重操作锁泄漏修复；深度清理/缓存假干净修复；软链防护补齐；还原点完整性明示；诊断大小假探测判死。", "sha256": "a318aa20c0708c3ae21abfdf2c6540dede68254755aea7a68d214888f5a26bee", "versionCode": 97, "versionName": "1.3.82"}
