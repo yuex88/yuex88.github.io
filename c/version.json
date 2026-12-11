@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.91：深挖续轮——du退出码精确解析、弹窗销毁守卫、高德禁用进诊断、备份孤儿不被清、打码补漏、shell pid首现认、副本过期墙钟、find fail-closed补齐等多项边角。", "sha256": "1e4ee77b56c5c13d4e1ddb793f44f0df98e99169cf7f7ee0ef94813883fce5a0", "versionCode": 106, "versionName": "1.3.91"}
+{"apkUrl": "c.apk", "changelog": "v1.3.92：深挖续轮——du根软链不跟随、视频软链子树标不完整、报告打码补漏、高德查询异常判未知、ps截断不假报已停、弹窗失败复位、开机root复测等多项边角。", "sha256": "41645ae4ed78af6acb48411d019e0fdbfc444ea2a6781801d64d25dba1b74562", "versionCode": 107, "versionName": "1.3.92"}
