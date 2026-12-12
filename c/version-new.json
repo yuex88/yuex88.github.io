@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.137：整体深挖第2/10轮，空文件夹root只删空目录、残留防丢防重复、市场坏清单不毒缓存、性能与体验一批修复。", "sha256": "d0003a391f372ed62f50eac8fd2986bdfb55bed79d7b974f42ad4e9d28d261ba", "versionCode": 152, "versionName": "1.3.137"}
+{"apkUrl": "c.apk", "changelog": "v1.3.138：整体深挖第3/10轮，视频传输复核修复、市场坏清单保留缓存、恢复备份失败确认、安全与打码一批修复。", "sha256": "ddeebeeefb326ed334b1fd67a9ea84425c860b6c7543afca0ea42a077380f36c", "versionCode": 153, "versionName": "1.3.138"}
