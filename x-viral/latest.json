@@ -1,0 +1,270 @@
+{
+  "daily": null,
+  "hot_posts": [
+    {
+      "author": "Fabrizio Romano",
+      "category": "英文圈",
+      "handle": "FabrizioRomano",
+      "likes": "1.9万",
+      "posted": "约1小时前(抓取时)",
+      "replies": "559",
+      "reposts": "1416",
+      "summary": "C罗与 Al Bulaihi 冲突相关帖",
+      "url": "https://x.com/FabrizioRomano/status/2131785417741721634",
+      "views": "221万"
+    },
+    {
+      "author": "Elon Musk",
+      "category": "英文圈",
+      "handle": "elonmusk",
+      "likes": "1.2万",
+      "posted": "近期(主页显示)",
+      "replies": "1038",
+      "reposts": "1036",
+      "summary": "Kiko 相关帖",
+      "url": "https://x.com/elonmusk/status/2131767892742324470",
+      "views": "234万"
+    },
+    {
+      "author": "ESPN",
+      "category": "英文圈",
+      "handle": "espn",
+      "likes": "4259",
+      "posted": "约12小时前(抓取时)",
+      "replies": "61",
+      "reposts": "448",
+      "summary": "Oregon State 罚球/判罚相关视频帖",
+      "url": "https://x.com/espn/status/2131618446404141262",
+      "views": "119万"
+    },
+    {
+      "author": "NBA",
+      "category": "英文圈",
+      "handle": "NBA",
+      "likes": "1.7万",
+      "posted": "约14小时前(抓取时)",
+      "replies": "347",
+      "reposts": "4468",
+      "summary": "Celtics 杯赛相关帖(置顶)",
+      "url": "https://x.com/NBA/status/2131594406855680234",
+      "views": "61万"
+    },
+    {
+      "author": "Culture Crave",
+      "category": "英文圈",
+      "handle": "CultureCrave",
+      "likes": "3.8万",
+      "posted": "约20小时前(抓取时)",
+      "replies": "55",
+      "reposts": "1140",
+      "summary": "Vanessa 相关影视帖",
+      "url": "https://x.com/CultureCrave/status/2131503454833328297",
+      "views": "54万"
+    },
+    {
+      "author": "数字生命卡兹克",
+      "category": "AI中文",
+      "handle": "Khazix0918",
+      "likes": "835",
+      "posted": "约9小时前(抓取时)",
+      "replies": "334",
+      "reposts": "47",
+      "summary": "GPT-6.3 Astra 能力瓶颈卡在硬件，下单128G Mac Studio",
+      "url": "https://x.com/Khazix0918/status/2131669139999891918",
+      "views": "21万"
+    },
+    {
+      "author": "歸藏",
+      "category": "AI中文",
+      "handle": "op7418",
+      "likes": "1139",
+      "posted": "约14小时前(抓取时)",
+      "replies": "110",
+      "reposts": "119",
+      "summary": "AI工具/产品相关置顶帖",
+      "url": "https://x.com/op7418/status/2131590027503436112",
+      "views": "11万"
+    },
+    {
+      "author": "宝玉",
+      "category": "AI中文",
+      "handle": "dotey",
+      "likes": "480",
+      "posted": "约13小时前(抓取时)",
+      "replies": "58",
+      "reposts": "81",
+      "summary": "引用卡兹克的AI相关帖",
+      "url": "https://x.com/dotey/status/2131605797725495331",
+      "views": "5万"
+    },
+    {
+      "author": "另一面",
+      "category": "宏观美股",
+      "handle": "OtherSideBJ",
+      "likes": "125",
+      "posted": "约7小时前(抓取时)",
+      "replies": "9",
+      "reposts": "21",
+      "summary": "美股相关帖",
+      "url": "https://x.com/OtherSideBJ/status/2131700019392885124",
+      "views": "1.5万"
+    }
+  ],
+  "meta": {
+    "cadence": "每天两轮约 08:38 与 19:38 (Asia/Shanghai) 更新，首轮正式扫 2026-12-13 早上",
+    "data_kind": "trial_seed",
+    "source": "未登录只读打开 X 账号主页抓取的页面实显数据（回复/转发/点赞/浏览）；收藏数主页不显示。全球趋势为第三方镜像 getdaytrends.com，非 X 官方榜（未登录拿不到官方趋势/For You/搜索Top）。",
+    "thresholds": {
+      "media_official": "浏览>=10万 或 点赞>=1000 或 回复>=300",
+      "personal": "浏览>=5万 或 点赞>=500 或 回复>=300",
+      "window": "近36小时帖子"
+    },
+    "title": "X 中文AI+币圈爆款账号池 · 每日数据",
+    "updated_at": "2026-12-13T01:57:00+08:00",
+    "usage_note": "给 AI 做帖子用：引用数字时注明数据时点 updated_at；数字为抓取时页面显示值（如 21万），不要自行换算成精确数；帖子要点为概括，写稿引用原文请打开 url 核对。"
+  },
+  "pool": [
+    {
+      "category": "AI中文",
+      "handle": "Khazix0918",
+      "name": "数字生命卡兹克",
+      "status": "verified"
+    },
+    {
+      "category": "AI中文",
+      "handle": "op7418",
+      "name": "歸藏",
+      "status": "verified"
+    },
+    {
+      "category": "AI中文",
+      "handle": "dotey",
+      "name": "宝玉",
+      "status": "verified"
+    },
+    {
+      "category": "AI中文",
+      "handle": "vista8",
+      "name": "向阳乔木",
+      "status": "candidate"
+    },
+    {
+      "category": "宏观美股",
+      "handle": "OtherSideBJ",
+      "name": "另一面",
+      "status": "verified"
+    },
+    {
+      "category": "币圈",
+      "handle": "cz_binance",
+      "name": "CZ",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈",
+      "handle": "heyibinance",
+      "name": "何一",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈",
+      "handle": "JustinSunTron",
+      "name": "孙宇晨",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈链上",
+      "handle": "ai_9684xtpa",
+      "name": "ai姨",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈链上",
+      "handle": "EmberCN",
+      "name": "余烬",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈媒体",
+      "handle": "WuBlockchain",
+      "name": "吴说",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈媒体",
+      "handle": "PANews",
+      "name": "PANews",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈媒体",
+      "handle": "Foresight_News",
+      "name": "Foresight News",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈媒体",
+      "handle": "OdailyChina",
+      "name": "Odaily",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈媒体",
+      "handle": "TechFlowPost",
+      "name": "深潮",
+      "status": "candidate"
+    },
+    {
+      "category": "币圈媒体",
+      "handle": "BlockBeatsAsia",
+      "name": "律动",
+      "status": "candidate"
+    }
+  ],
+  "trending_worldwide_trial": {
+    "fetched_at": "2026-12-13T01:53:00+08:00",
+    "source": "getdaytrends.com Worldwide Now（第三方镜像，非X官方）",
+    "topics": [
+      {
+        "posts": "152.7K",
+        "topic": "العمري"
+      },
+      {
+        "posts": "51.5K",
+        "topic": "#SixTONESANN"
+      },
+      {
+        "posts": "47.6K",
+        "topic": "#OxytoxinSeriesEP6"
+      },
+      {
+        "posts": "47.5K",
+        "topic": "THE GRIM LOVER CHAPTER 3"
+      },
+      {
+        "posts": "45.4K",
+        "topic": "#TheGrimLoverEP3"
+      },
+      {
+        "posts": "30.1K",
+        "topic": "Leeds"
+      },
+      {
+        "posts": "20.6K",
+        "topic": "wirtz"
+      },
+      {
+        "posts": "16.9K",
+        "topic": "#النصر_الشباب"
+      },
+      {
+        "posts": "11.3K",
+        "topic": "Isak"
+      },
+      {
+        "posts": null,
+        "topic": "Gakpo"
+      }
+    ]
+  }
+}
