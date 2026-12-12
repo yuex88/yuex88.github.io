@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.142：整体深挖第7/10轮，裸snValue打码预筛、https pin坏键fail-closed、高德重开认执行结果、错误账本后台落盘、视频副本上限不删无标记、旧建议拉取失败清掉、缓存批量清排除已冻结、文案对齐实际等一批修复。", "sha256": "1f3693ab0a78688312357c189c72b363bfe6390e79fed0b17fd2943c10c32f23", "versionCode": 157, "versionName": "1.3.142"}
+{"apkUrl": "c.apk", "changelog": "v1.3.143：整体深挖第8/10轮，sn分隔符打码、视频副本上限不反噬、高德重开超时取消、还原点prune跳过删不掉、错误账本有界排空、旧建议拉取即清、缓存禁用fail-closed、https pin落盘、DNS有界池、文件页公共APK私有副本防换包等一批修复。", "sha256": "d062901e71ee9b95d8ce6693a997510f48c3e491d5463e8dde06879c4e2f9fcc", "versionCode": 158, "versionName": "1.3.143"}
