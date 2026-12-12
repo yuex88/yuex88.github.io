@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.138：整体深挖第3/10轮，视频传输复核修复、市场坏清单保留缓存、恢复备份失败确认、安全与打码一批修复。", "sha256": "ddeebeeefb326ed334b1fd67a9ea84425c860b6c7543afca0ea42a077380f36c", "versionCode": 153, "versionName": "1.3.138"}
+{"apkUrl": "c.apk", "changelog": "v1.3.139：整体深挖第4/10轮，裸经纬度打码回归修复、还原点上传打码移后台、建议在飞作废、市场缓存来源校验、深清扫描过期等一批修复。", "sha256": "9e80a98a923230adad297cbbaf259b44477bf4cb2887f2eb72906fbbb557a1f2", "versionCode": 154, "versionName": "1.3.139"}
