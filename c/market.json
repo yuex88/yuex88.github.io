@@ -25,6 +25,19 @@
    "apkUrl": "http://139.159.246.6/c/apps/carup.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.carup.car.png",
    "versionCode": 85
+  },
+  {
+   "name": "车机蓝牙接管",
+   "pkg": "com.carbt.takeover",
+   "version": "0.4.0",
+   "size": 180127,
+   "sha256": "4b4d5247821006a98fc0a84fa79d08482d864a3ac7c79ba2747555e6ced3656b",
+   "certSha256": "faa429b3f7fb40b5b9a412e9cfe981d7f27bc4cbb95844da2a9c9ea6ba42366e",
+   "category": "互联",
+   "desc": "把厂家蓝牙切换到安卓原生蓝牙，内置GKUI19（安卓5.1）车型配置。需root授权，先跑通用探测（只读）看结论再切换；切换约10-30秒，失败自动回滚，重启车机恢复厂家蓝牙",
+   "apkUrl": "http://139.159.246.6/c/apps/carbt-takeover.apk",
+   "iconUrl": "http://139.159.246.6/c/icons/com.carbt.takeover.png",
+   "versionCode": 4
   }
  ]
 }
