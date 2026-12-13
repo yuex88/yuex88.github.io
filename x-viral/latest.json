@@ -1,156 +1,72 @@
 {
   "daily": {
-    "run_at": "2026-12-13T08:45:00+08:00",
-    "round": "早轮补跑",
-    "scanned_accounts": 15,
+    "run_at": "2026-12-13T19:49:00+08:00",
+    "round": "晚轮补跑",
+    "scanned_accounts": 16,
     "pool_accounts": 16,
-    "new_posts": 12,
-    "note": "PANews 原handle不存在已更正为 PANewsCN 待核对；未登录主页每号仅可见最近约5条"
+    "new_posts": 5,
+    "note": "PANewsCN 核对正常已 verified；未登录主页每号仅可见最近数条"
   },
   "hot_posts": [
     {
       "author": "CZ",
       "handle": "cz_binance",
       "category": "币圈",
-      "posted": "约13小时前(抓取时)",
-      "summary": "提醒 Ledger 用户更新固件和应用（引 Ledger 安全更新帖）",
-      "replies": "168",
-      "reposts": "297",
-      "likes": "3370",
-      "views": "571186",
-      "url": "https://x.com/cz_binance/status/2131703291218415725"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "引 DiscusFish：Agent 在链上抢救3700万美金回热钱包",
-      "replies": "130",
-      "reposts": "198",
-      "likes": "1517",
-      "views": "468717",
-      "url": "https://x.com/cz_binance/status/2131745293591040186"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "引 Cointelegraph：16年前中本聪发布 Bitcoin v0.3.19 后消失",
-      "replies": "141",
-      "reposts": "332",
-      "likes": "4327",
-      "views": "430717",
-      "url": "https://x.com/cz_binance/status/2131744452238794837"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "回应 Ray Youssef 相关推文，称引用帖已总结要点并补充几点",
-      "replies": "91",
-      "reposts": "66",
-      "likes": "580",
-      "views": "248243",
-      "url": "https://x.com/cz_binance/status/2131741160272277587"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "引 Anndy Lian 慈善帖 Doing good comes from the heart",
-      "replies": "55",
-      "reposts": "44",
-      "likes": "426",
-      "views": "239956",
-      "url": "https://x.com/cz_binance/status/2131741513059328018"
+      "posted": "约7小时前(抓取时)",
+      "summary": "BNB Chain 转向抗量子，demo已就绪、测试网将至，称圣诞节前能用上",
+      "replies": "263",
+      "reposts": "455",
+      "likes": "2837",
+      "views": "290309",
+      "url": "https://x.com/cz_binance/status/2131973487019589902"
     },
     {
       "author": "孙宇晨",
       "handle": "justinsuntron",
       "category": "币圈",
-      "posted": "约23小时前(抓取时)",
-      "summary": "BitTorrent 新版发布，模型权重/磁力链接上 HuggingFace",
-      "replies": "56",
-      "reposts": "45",
-      "likes": "395",
-      "views": "130481",
-      "url": "https://x.com/justinsuntron/status/2131563119998861635"
+      "posted": "约9小时前(抓取时)",
+      "summary": "在 Fort Hamilton Parkway 地铁站缅怀 Jacky Liang（中文版）",
+      "replies": "221",
+      "reposts": "250",
+      "likes": "3883",
+      "views": "185414",
+      "url": "https://x.com/JustinSunTron/status/2131935989064978834"
+    },
+    {
+      "author": "宝玉",
+      "handle": "dotey",
+      "category": "AI中文",
+      "posted": "约11小时前(抓取时)",
+      "summary": "用 GPT-6.3 Astra 重做《桃花源记》相关内容",
+      "replies": "169",
+      "reposts": "98",
+      "likes": "710",
+      "views": "101030",
+      "url": "https://x.com/dotey/status/2131909617349480880"
     },
     {
       "author": "孙宇晨",
       "handle": "justinsuntron",
       "category": "币圈",
-      "posted": "约23小时前(抓取时)",
-      "summary": "BitTorrent 团队致谢，Qwen 模型磁力链接相关",
-      "replies": "37",
-      "reposts": "33",
-      "likes": "243",
-      "views": "101002",
-      "url": "https://x.com/justinsuntron/status/2131559785827614932"
-    },
-    {
-      "author": "何一",
-      "handle": "heyibinance",
-      "category": "币圈",
-      "posted": "约13小时前(抓取时)",
-      "summary": "钱包安全提醒：整理资产、转入冷存储",
-      "replies": "183",
-      "reposts": "88",
-      "likes": "723",
-      "views": "96833",
-      "url": "https://x.com/heyibinance/status/2131707041211441403"
-    },
-    {
-      "author": "何一",
-      "handle": "heyibinance",
-      "category": "币圈",
-      "posted": "12月11日(抓取时)",
-      "summary": "后量子/量子安全相关讨论帖",
-      "replies": "304",
-      "reposts": "182",
-      "likes": "910",
-      "views": "95928",
-      "url": "https://x.com/heyibinance/status/2131390997360345113"
+      "posted": "约9小时前(抓取时)",
+      "summary": "缅怀 Jacky Liang 帖英文版",
+      "replies": "57",
+      "reposts": "61",
+      "likes": "675",
+      "views": "82657",
+      "url": "https://x.com/JustinSunTron/status/2131935921562132673"
     },
     {
       "author": "数字生命卡兹克",
       "handle": "Khazix0918",
       "category": "AI中文",
-      "posted": "约11小时前(抓取时)",
-      "summary": "Blender 优化/AI 工作流相关帖",
-      "replies": "50",
-      "reposts": "47",
-      "likes": "423",
-      "views": "73896",
-      "url": "https://x.com/Khazix0918/status/2131732895127794016"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约14小时前(抓取时)",
-      "summary": "B.AI 也上线 6.3 相关帖",
-      "replies": "88",
-      "reposts": "21",
-      "likes": "141",
-      "views": "72328",
-      "url": "https://x.com/justinsuntron/status/2131700189425766689"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约18小时前(抓取时)",
-      "summary": "USDT 在 TRON 网络相关帖",
-      "replies": "53",
-      "reposts": "36",
-      "likes": "153",
-      "views": "55645",
-      "url": "https://x.com/justinsuntron/status/2131630133911921035"
+      "posted": "约22小时前(抓取时)",
+      "summary": "GPT-6.3 Astra 玩3D渲染、受硬件限制，分享相关福利",
+      "replies": "67",
+      "reposts": "44",
+      "likes": "460",
+      "views": "55316",
+      "url": "https://x.com/Khazix0918/status/2131743773319475518"
     }
   ],
   "meta": {
@@ -163,7 +79,7 @@
       "window": "近36小时帖子"
     },
     "title": "X 中文AI+币圈爆款账号池 · 每日数据",
-    "updated_at": "2026-12-13T08:45:00+08:00",
+    "updated_at": "2026-12-13T19:49:00+08:00",
     "usage_note": "给 AI 做帖子用：引用数字时注明数据时点 updated_at；数字为抓取时页面显示值（如 21万），不要自行换算成精确数；帖子要点为概括，写稿引用原文请打开 url 核对。"
   },
   "pool": [
@@ -237,7 +153,7 @@
       "handle": "PANewsCN",
       "name": "PANews",
       "category": "币圈媒体",
-      "status": "candidate"
+      "status": "verified"
     },
     {
       "handle": "Foresight_News",
