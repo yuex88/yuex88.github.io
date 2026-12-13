@@ -1,118 +1,161 @@
 {
-  "daily": null,
+  "daily": {
+    "run_at": "2026-12-13T08:45:00+08:00",
+    "round": "早轮补跑",
+    "scanned_accounts": 15,
+    "pool_accounts": 16,
+    "new_posts": 12,
+    "note": "PANews 原handle不存在已更正为 PANewsCN 待核对；未登录主页每号仅可见最近约5条"
+  },
   "hot_posts": [
     {
-      "author": "Fabrizio Romano",
-      "category": "英文圈",
-      "handle": "FabrizioRomano",
-      "likes": "1.9万",
-      "posted": "约1小时前(抓取时)",
-      "replies": "559",
-      "reposts": "1416",
-      "summary": "C罗与 Al Bulaihi 冲突相关帖",
-      "url": "https://x.com/FabrizioRomano/status/2131785417741721634",
-      "views": "221万"
+      "author": "CZ",
+      "handle": "cz_binance",
+      "category": "币圈",
+      "posted": "约13小时前(抓取时)",
+      "summary": "提醒 Ledger 用户更新固件和应用（引 Ledger 安全更新帖）",
+      "replies": "168",
+      "reposts": "297",
+      "likes": "3370",
+      "views": "571186",
+      "url": "https://x.com/cz_binance/status/2131703291218415725"
     },
     {
-      "author": "Elon Musk",
-      "category": "英文圈",
-      "handle": "elonmusk",
-      "likes": "1.2万",
-      "posted": "近期(主页显示)",
-      "replies": "1038",
-      "reposts": "1036",
-      "summary": "Kiko 相关帖",
-      "url": "https://x.com/elonmusk/status/2131767892742324470",
-      "views": "234万"
+      "author": "CZ",
+      "handle": "cz_binance",
+      "category": "币圈",
+      "posted": "约11小时前(抓取时)",
+      "summary": "引 DiscusFish：Agent 在链上抢救3700万美金回热钱包",
+      "replies": "130",
+      "reposts": "198",
+      "likes": "1517",
+      "views": "468717",
+      "url": "https://x.com/cz_binance/status/2131745293591040186"
     },
     {
-      "author": "ESPN",
-      "category": "英文圈",
-      "handle": "espn",
-      "likes": "4259",
-      "posted": "约12小时前(抓取时)",
-      "replies": "61",
-      "reposts": "448",
-      "summary": "Oregon State 罚球/判罚相关视频帖",
-      "url": "https://x.com/espn/status/2131618446404141262",
-      "views": "119万"
+      "author": "CZ",
+      "handle": "cz_binance",
+      "category": "币圈",
+      "posted": "约11小时前(抓取时)",
+      "summary": "引 Cointelegraph：16年前中本聪发布 Bitcoin v0.3.19 后消失",
+      "replies": "141",
+      "reposts": "332",
+      "likes": "4327",
+      "views": "430717",
+      "url": "https://x.com/cz_binance/status/2131744452238794837"
     },
     {
-      "author": "NBA",
-      "category": "英文圈",
-      "handle": "NBA",
-      "likes": "1.7万",
-      "posted": "约14小时前(抓取时)",
-      "replies": "347",
-      "reposts": "4468",
-      "summary": "Celtics 杯赛相关帖(置顶)",
-      "url": "https://x.com/NBA/status/2131594406855680234",
-      "views": "61万"
+      "author": "CZ",
+      "handle": "cz_binance",
+      "category": "币圈",
+      "posted": "约11小时前(抓取时)",
+      "summary": "回应 Ray Youssef 相关推文，称引用帖已总结要点并补充几点",
+      "replies": "91",
+      "reposts": "66",
+      "likes": "580",
+      "views": "248243",
+      "url": "https://x.com/cz_binance/status/2131741160272277587"
     },
     {
-      "author": "Culture Crave",
-      "category": "英文圈",
-      "handle": "CultureCrave",
-      "likes": "3.8万",
-      "posted": "约20小时前(抓取时)",
+      "author": "CZ",
+      "handle": "cz_binance",
+      "category": "币圈",
+      "posted": "约11小时前(抓取时)",
+      "summary": "引 Anndy Lian 慈善帖 Doing good comes from the heart",
       "replies": "55",
-      "reposts": "1140",
-      "summary": "Vanessa 相关影视帖",
-      "url": "https://x.com/CultureCrave/status/2131503454833328297",
-      "views": "54万"
+      "reposts": "44",
+      "likes": "426",
+      "views": "239956",
+      "url": "https://x.com/cz_binance/status/2131741513059328018"
+    },
+    {
+      "author": "孙宇晨",
+      "handle": "justinsuntron",
+      "category": "币圈",
+      "posted": "约23小时前(抓取时)",
+      "summary": "BitTorrent 新版发布，模型权重/磁力链接上 HuggingFace",
+      "replies": "56",
+      "reposts": "45",
+      "likes": "395",
+      "views": "130481",
+      "url": "https://x.com/justinsuntron/status/2131563119998861635"
+    },
+    {
+      "author": "孙宇晨",
+      "handle": "justinsuntron",
+      "category": "币圈",
+      "posted": "约23小时前(抓取时)",
+      "summary": "BitTorrent 团队致谢，Qwen 模型磁力链接相关",
+      "replies": "37",
+      "reposts": "33",
+      "likes": "243",
+      "views": "101002",
+      "url": "https://x.com/justinsuntron/status/2131559785827614932"
+    },
+    {
+      "author": "何一",
+      "handle": "heyibinance",
+      "category": "币圈",
+      "posted": "约13小时前(抓取时)",
+      "summary": "钱包安全提醒：整理资产、转入冷存储",
+      "replies": "183",
+      "reposts": "88",
+      "likes": "723",
+      "views": "96833",
+      "url": "https://x.com/heyibinance/status/2131707041211441403"
+    },
+    {
+      "author": "何一",
+      "handle": "heyibinance",
+      "category": "币圈",
+      "posted": "12月11日(抓取时)",
+      "summary": "后量子/量子安全相关讨论帖",
+      "replies": "304",
+      "reposts": "182",
+      "likes": "910",
+      "views": "95928",
+      "url": "https://x.com/heyibinance/status/2131390997360345113"
     },
     {
       "author": "数字生命卡兹克",
-      "category": "AI中文",
       "handle": "Khazix0918",
-      "likes": "835",
-      "posted": "约9小时前(抓取时)",
-      "replies": "334",
+      "category": "AI中文",
+      "posted": "约11小时前(抓取时)",
+      "summary": "Blender 优化/AI 工作流相关帖",
+      "replies": "50",
       "reposts": "47",
-      "summary": "GPT-6.3 Astra 能力瓶颈卡在硬件，下单128G Mac Studio",
-      "url": "https://x.com/Khazix0918/status/2131669139999891918",
-      "views": "21万"
+      "likes": "423",
+      "views": "73896",
+      "url": "https://x.com/Khazix0918/status/2131732895127794016"
     },
     {
-      "author": "歸藏",
-      "category": "AI中文",
-      "handle": "op7418",
-      "likes": "1139",
+      "author": "孙宇晨",
+      "handle": "justinsuntron",
+      "category": "币圈",
       "posted": "约14小时前(抓取时)",
-      "replies": "110",
-      "reposts": "119",
-      "summary": "AI工具/产品相关置顶帖",
-      "url": "https://x.com/op7418/status/2131590027503436112",
-      "views": "11万"
-    },
-    {
-      "author": "宝玉",
-      "category": "AI中文",
-      "handle": "dotey",
-      "likes": "480",
-      "posted": "约13小时前(抓取时)",
-      "replies": "58",
-      "reposts": "81",
-      "summary": "引用卡兹克的AI相关帖",
-      "url": "https://x.com/dotey/status/2131605797725495331",
-      "views": "5万"
-    },
-    {
-      "author": "另一面",
-      "category": "宏观美股",
-      "handle": "OtherSideBJ",
-      "likes": "125",
-      "posted": "约7小时前(抓取时)",
-      "replies": "9",
+      "summary": "B.AI 也上线 6.3 相关帖",
+      "replies": "88",
       "reposts": "21",
-      "summary": "美股相关帖",
-      "url": "https://x.com/OtherSideBJ/status/2131700019392885124",
-      "views": "1.5万"
+      "likes": "141",
+      "views": "72328",
+      "url": "https://x.com/justinsuntron/status/2131700189425766689"
+    },
+    {
+      "author": "孙宇晨",
+      "handle": "justinsuntron",
+      "category": "币圈",
+      "posted": "约18小时前(抓取时)",
+      "summary": "USDT 在 TRON 网络相关帖",
+      "replies": "53",
+      "reposts": "36",
+      "likes": "153",
+      "views": "55645",
+      "url": "https://x.com/justinsuntron/status/2131630133911921035"
     }
   ],
   "meta": {
     "cadence": "每天两轮约 08:38 与 19:38 (Asia/Shanghai) 更新，首轮正式扫 2026-12-13 早上",
-    "data_kind": "trial_seed",
+    "data_kind": "daily",
     "source": "未登录只读打开 X 账号主页抓取的页面实显数据（回复/转发/点赞/浏览）；收藏数主页不显示。全球趋势为第三方镜像 getdaytrends.com，非 X 官方榜（未登录拿不到官方趋势/For You/搜索Top）。",
     "thresholds": {
       "media_official": "浏览>=10万 或 点赞>=1000 或 回复>=300",
@@ -120,105 +163,105 @@
       "window": "近36小时帖子"
     },
     "title": "X 中文AI+币圈爆款账号池 · 每日数据",
-    "updated_at": "2026-12-13T01:57:00+08:00",
+    "updated_at": "2026-12-13T08:45:00+08:00",
     "usage_note": "给 AI 做帖子用：引用数字时注明数据时点 updated_at；数字为抓取时页面显示值（如 21万），不要自行换算成精确数；帖子要点为概括，写稿引用原文请打开 url 核对。"
   },
   "pool": [
     {
-      "category": "AI中文",
       "handle": "Khazix0918",
       "name": "数字生命卡兹克",
+      "category": "AI中文",
       "status": "verified"
     },
     {
-      "category": "AI中文",
       "handle": "op7418",
       "name": "歸藏",
+      "category": "AI中文",
       "status": "verified"
     },
     {
-      "category": "AI中文",
       "handle": "dotey",
       "name": "宝玉",
+      "category": "AI中文",
       "status": "verified"
     },
     {
-      "category": "AI中文",
       "handle": "vista8",
       "name": "向阳乔木",
-      "status": "candidate"
-    },
-    {
-      "category": "宏观美股",
-      "handle": "OtherSideBJ",
-      "name": "另一面",
+      "category": "AI中文",
       "status": "verified"
     },
     {
-      "category": "币圈",
+      "handle": "OtherSideBJ",
+      "name": "另一面",
+      "category": "宏观美股",
+      "status": "verified"
+    },
+    {
       "handle": "cz_binance",
       "name": "CZ",
-      "status": "candidate"
+      "category": "币圈",
+      "status": "verified"
     },
     {
-      "category": "币圈",
       "handle": "heyibinance",
       "name": "何一",
-      "status": "candidate"
+      "category": "币圈",
+      "status": "verified"
     },
     {
-      "category": "币圈",
       "handle": "JustinSunTron",
       "name": "孙宇晨",
-      "status": "candidate"
+      "category": "币圈",
+      "status": "verified"
     },
     {
-      "category": "币圈链上",
       "handle": "ai_9684xtpa",
       "name": "ai姨",
-      "status": "candidate"
+      "category": "币圈链上",
+      "status": "verified"
     },
     {
-      "category": "币圈链上",
       "handle": "EmberCN",
       "name": "余烬",
-      "status": "candidate"
+      "category": "币圈链上",
+      "status": "verified"
     },
     {
-      "category": "币圈媒体",
       "handle": "WuBlockchain",
       "name": "吴说",
-      "status": "candidate"
+      "category": "币圈媒体",
+      "status": "verified"
     },
     {
-      "category": "币圈媒体",
-      "handle": "PANews",
+      "handle": "PANewsCN",
       "name": "PANews",
+      "category": "币圈媒体",
       "status": "candidate"
     },
     {
-      "category": "币圈媒体",
       "handle": "Foresight_News",
       "name": "Foresight News",
-      "status": "candidate"
+      "category": "币圈媒体",
+      "status": "verified"
     },
     {
-      "category": "币圈媒体",
       "handle": "OdailyChina",
       "name": "Odaily",
-      "status": "candidate"
+      "category": "币圈媒体",
+      "status": "verified"
     },
     {
-      "category": "币圈媒体",
       "handle": "TechFlowPost",
       "name": "深潮",
-      "status": "candidate"
+      "category": "币圈媒体",
+      "status": "verified"
     },
     {
-      "category": "币圈媒体",
       "handle": "BlockBeatsAsia",
       "name": "律动",
-      "status": "candidate"
+      "category": "币圈媒体",
+      "status": "verified"
     }
   ],
   "trending_worldwide_trial": {
