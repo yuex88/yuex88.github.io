@@ -51,6 +51,19 @@
    "apkUrl": "http://139.159.246.6/c/apps/carbt-takeover.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.carbt.takeover.png",
    "versionCode": 4
+  },
+  {
+   "name": "GKUI19蓝牙管理",
+   "pkg": "com.binyue.btfix",
+   "version": "2.0",
+   "size": 99119,
+   "sha256": "c7f978df8e011786af60233fe144730cc6a96d8eb350edf81349ce10bfd20b0e",
+   "certSha256": "654ec9d3fcb41fde441c06a886190669e3de09371ba9f31b76ca2b16ee8aadca",
+   "category": "互联",
+   "desc": "GKUI19专属：厂家蓝牙与安卓5.1原生蓝牙一键切换，可设开机自动执行默认选项，重启不用手动再切。需root授权；与车机蓝牙接管0.4.0二选一，别同时切换",
+   "apkUrl": "http://139.159.246.6/c/apps/btfix.apk",
+   "iconUrl": "http://139.159.246.6/c/icons/com.binyue.btfix.png",
+   "versionCode": 4
   }
  ]
 }
