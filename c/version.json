@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.148：壁纸页改版——去掉精选内置图，只走在线搜图一条路，打开先推热门壁纸（多热词聚合），输关键词搜360/堆糖/Bing，点图预览一键设壁纸。", "sha256": "c7a1c7aa3f536972018d6bd56a21b24d2c6d7b1db1de364ad0520faffa2eb123", "versionCode": 163, "versionName": "1.3.148"}
+{"apkUrl": "c.apk", "changelog": "v1.3.149：壁纸预览加「保存到车机」，原图存入 Pictures/车机壁纸，供 CarUp 沉浸模式长按换壁纸时选图。", "sha256": "1cb0cd91b777cd8d2d9c44a3eb9360ec0975e78e347c5638910f000745ce26f7", "versionCode": 164, "versionName": "1.3.149"}
