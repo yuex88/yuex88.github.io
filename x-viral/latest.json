@@ -1,72 +1,48 @@
 {
   "daily": {
-    "run_at": "2026-12-13T19:49:00+08:00",
-    "round": "晚轮补跑",
+    "run_at": "2026-12-14T08:50:00+08:00",
+    "round": "早轮补跑",
     "scanned_accounts": 16,
     "pool_accounts": 16,
-    "new_posts": 5,
-    "note": "PANewsCN 核对正常已 verified；未登录主页每号仅可见最近数条"
+    "new_posts": 3,
+    "note": "定时轮403补跑成功；未登录主页每号仅可见最近数条"
   },
   "hot_posts": [
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约7小时前(抓取时)",
-      "summary": "BNB Chain 转向抗量子，demo已就绪、测试网将至，称圣诞节前能用上",
-      "replies": "263",
-      "reposts": "455",
-      "likes": "2837",
-      "views": "290309",
-      "url": "https://x.com/cz_binance/status/2131973487019589902"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约9小时前(抓取时)",
-      "summary": "在 Fort Hamilton Parkway 地铁站缅怀 Jacky Liang（中文版）",
-      "replies": "221",
-      "reposts": "250",
-      "likes": "3883",
-      "views": "185414",
-      "url": "https://x.com/JustinSunTron/status/2131935989064978834"
-    },
-    {
-      "author": "宝玉",
-      "handle": "dotey",
-      "category": "AI中文",
-      "posted": "约11小时前(抓取时)",
-      "summary": "用 GPT-6.3 Astra 重做《桃花源记》相关内容",
-      "replies": "169",
-      "reposts": "98",
-      "likes": "710",
-      "views": "101030",
-      "url": "https://x.com/dotey/status/2131909617349480880"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约9小时前(抓取时)",
-      "summary": "缅怀 Jacky Liang 帖英文版",
-      "replies": "57",
-      "reposts": "61",
-      "likes": "675",
-      "views": "82657",
-      "url": "https://x.com/JustinSunTron/status/2131935921562132673"
-    },
     {
       "author": "数字生命卡兹克",
       "handle": "Khazix0918",
       "category": "AI中文",
-      "posted": "约22小时前(抓取时)",
-      "summary": "GPT-6.3 Astra 玩3D渲染、受硬件限制，分享相关福利",
-      "replies": "67",
-      "reposts": "44",
-      "likes": "460",
-      "views": "55316",
-      "url": "https://x.com/Khazix0918/status/2131743773319475518"
+      "posted": "约16小时前(抓取时)",
+      "summary": "为 GPT-6.3 Astra 做3D渲染卡存储，被迫买4T固态；渲染节点太碎不用渲染农场",
+      "replies": "118",
+      "reposts": "17",
+      "likes": "257",
+      "views": "91142",
+      "url": "https://x.com/Khazix0918/status/2132033090902229031"
+    },
+    {
+      "author": "歸藏",
+      "handle": "op7418",
+      "category": "AI中文",
+      "posted": "约13小时前(抓取时)",
+      "summary": "GPT-6.3 Astra 持续模式运行6小时做的机甲飞行游戏，可试玩",
+      "replies": "94",
+      "reposts": "80",
+      "likes": "688",
+      "views": "74116",
+      "url": "https://x.com/op7418/status/2132077646934888751"
+    },
+    {
+      "author": "另一面",
+      "handle": "OtherSideBJ",
+      "category": "宏观美股",
+      "posted": "约16小时前(抓取时)",
+      "summary": "今年像2018年但通胀高，美联储多半救不了美股、难以掉头降息",
+      "replies": "26",
+      "reposts": "33",
+      "likes": "231",
+      "views": "64120",
+      "url": "https://x.com/OtherSideBJ/status/2132029857198743892"
     }
   ],
   "meta": {
@@ -79,7 +55,7 @@
       "window": "近36小时帖子"
     },
     "title": "X 中文AI+币圈爆款账号池 · 每日数据",
-    "updated_at": "2026-12-13T19:49:00+08:00",
+    "updated_at": "2026-12-14T08:50:00+08:00",
     "usage_note": "给 AI 做帖子用：引用数字时注明数据时点 updated_at；数字为抓取时页面显示值（如 21万），不要自行换算成精确数；帖子要点为概括，写稿引用原文请打开 url 核对。"
   },
   "pool": [
