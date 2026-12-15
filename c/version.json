@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "v1.3.149：壁纸预览加「保存到车机」，原图存入 Pictures/车机壁纸，供 CarUp 沉浸模式长按换壁纸时选图。", "sha256": "1cb0cd91b777cd8d2d9c44a3eb9360ec0975e78e347c5638910f000745ce26f7", "versionCode": 164, "versionName": "1.3.149"}
+{"apkUrl": "c.apk", "changelog": "v1.3.150：首页加「蓝牙」核对页，只读核对 gocsdk 指纹与蓝牙实测项（不改系统），结果随真机报告回传。", "sha256": "6c03737267041655ff0e6e833d2156b5ab68c1d9b23b7c259ac750a07ef78c46", "versionCode": 165, "versionName": "1.3.150"}
