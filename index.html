@@ -240,4 +240,111 @@ window.setInterval(tick,600);window.setTimeout(tick,400);
   } catch (e) {}
 })();
 </script>
+<script>
+/* Market freshness bar (website runtime patch, 2026-12-16, design audit #8).
+   Observes the app's own market-data traffic (public WebSocket messages and
+   market REST calls) without changing it: records the newest server
+   timestamp and arrival time, then shows a persistent top bar with the
+   market time and delay. Green = live, amber = lagging, red = stalled. */
+(function () {
+  try {
+    if (window.__yuFresh) return;
+    window.__yuFresh = 1;
+    var lastMsgAt = 0, lastServerTs = 0, lastFetchAt = 0, fetchMs = 0, startedAt = Date.now();
+
+    function noteMessage(data) {
+      try {
+        if (typeof data !== "string" || data.indexOf('"ts"') < 0) return;
+        var now = Date.now(), best = 0, m, re = /"ts"\s*:\s*"?(\d{13})/g;
+        while ((m = re.exec(data))) {
+          var ts = +m[1];
+          if (ts > best && ts <= now + 5000) best = ts;
+        }
+        if (best) { lastServerTs = best; lastMsgAt = now; }
+      } catch (e) {}
+    }
+
+    var OrigWS = window.WebSocket;
+    if (OrigWS) {
+      var WrappedWS = function (url, protocols) {
+        var ws = protocols ? new OrigWS(url, protocols) : new OrigWS(url);
+        try { ws.addEventListener("message", function (ev) { noteMessage(ev.data); }); } catch (e) {}
+        return ws;
+      };
+      WrappedWS.prototype = OrigWS.prototype;
+      ["CONNECTING", "OPEN", "CLOSING", "CLOSED"].forEach(function (k) { WrappedWS[k] = OrigWS[k]; });
+      window.WebSocket = WrappedWS;
+    }
+
+    var origFetch = window.fetch;
+    if (origFetch) {
+      window.fetch = function (input, init) {
+        var url = "";
+        try { url = typeof input === "string" ? input : (input && input.url) || ""; } catch (e) {}
+        var isMarket = /okx\.com\/api\/v5\/(market|public)/.test(url) || /binance\.vision\/api\/v3\/ticker/.test(url) || /fapi\.binance\.com\/fapi\/v1\/ticker/.test(url);
+        if (!isMarket) return origFetch.apply(this, arguments);
+        var t0 = Date.now();
+        return origFetch.apply(this, arguments).then(function (res) {
+          lastFetchAt = Date.now(); fetchMs = lastFetchAt - t0;
+          return res;
+        });
+      };
+    }
+
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    function clock(ts) {
+      var d = new Date(ts);
+      return pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
+    }
+
+    var bar = document.createElement("div");
+    bar.id = "yu-fresh";
+    bar.setAttribute("aria-live", "off");
+    bar.style.cssText = "position:fixed;top:calc(env(safe-area-inset-top,0px) + 52px);right:8px;z-index:2147483000;" +
+      "pointer-events:none;display:flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;" +
+      "background:var(--pill-bg,rgba(20,24,32,.82));border:1px solid var(--card-border,rgba(255,255,255,.14));" +
+      "color:var(--dim,#9aa4b2);font-size:12px;font-weight:600;line-height:1.4;white-space:nowrap;" +
+      "font-variant-numeric:tabular-nums;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)";
+    var dot = document.createElement("span");
+    dot.style.cssText = "width:8px;height:8px;border-radius:50%;flex:none;background:var(--dim,#9aa4b2)";
+    var label = document.createElement("span");
+    label.textContent = "行情连接中…";
+    bar.appendChild(dot); bar.appendChild(label);
+
+    function mount() { if (document.body && !bar.parentNode) document.body.appendChild(bar); }
+    if (document.body) mount(); else document.addEventListener("DOMContentLoaded", mount);
+
+    function render() {
+      mount();
+      var now = Date.now();
+      var freshAt = Math.max(lastMsgAt, lastFetchAt);
+      var color, text;
+      if (!freshAt) {
+        var waiting = now - startedAt;
+        color = waiting > 15000 ? "var(--pnl-down,#f6465d)" : "var(--dim,#9aa4b2)";
+        text = waiting > 15000 ? "行情未连接" : "行情连接中…";
+      } else {
+        var age = now - freshAt;
+        var delay = lastServerTs && lastMsgAt ? Math.max(0, lastMsgAt - lastServerTs) : fetchMs;
+        var when = lastServerTs ? clock(lastServerTs) : clock(freshAt);
+        if (age > 10000) {
+          color = "var(--pnl-down,#f6465d)";
+          text = "行情停滞 " + Math.round(age / 1000) + "s · " + when;
+        } else if (age > 3000 || delay > 3000) {
+          color = "var(--amber,#f0b90b)";
+          text = "行情 " + when + " · 延迟 " + (delay / 1000).toFixed(1) + "s";
+        } else {
+          color = "var(--pnl-up,#0ecb81)";
+          text = "行情 " + when + " · 延迟 " + (delay / 1000).toFixed(1) + "s";
+        }
+      }
+      dot.style.background = color;
+      label.style.color = color;
+      if (label.textContent !== text) label.textContent = text;
+    }
+    render();
+    window.setInterval(render, 500);
+  } catch (e) {}
+})();
+</script>
 </body></html>
