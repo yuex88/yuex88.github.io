@@ -42,15 +42,15 @@
   {
    "name": "车机蓝牙接管",
    "pkg": "com.carbt.takeover",
-   "version": "0.4.0",
-   "size": 180127,
-   "sha256": "4b4d5247821006a98fc0a84fa79d08482d864a3ac7c79ba2747555e6ced3656b",
-   "certSha256": "faa429b3f7fb40b5b9a412e9cfe981d7f27bc4cbb95844da2a9c9ea6ba42366e",
+   "version": "0.5.1",
+   "size": 143385,
+   "sha256": "e44cbab024fa42a3f777f4710bfcaed6de4248c4218218fc7828ffe2c78e1a69",
+   "certSha256": "2ead501712b67a1d6c39ad3372ebaf33012d2d3e13511671cc8487a0fd89468c",
    "category": "互联",
-   "desc": "把厂家蓝牙切换到安卓原生蓝牙，内置GKUI19（安卓5.1）车型配置。需root授权，先跑通用探测（只读）看结论再切换；切换约10-30秒，失败自动回滚，重启车机恢复厂家蓝牙",
+   "desc": "把厂家蓝牙切换到安卓原生蓝牙，内置GKUI19（安卓5.1）车型配置，带App内蓝牙配对。需root授权，先跑通用探测（只读）看结论再切换；切换约10-30秒，失败自动回滚，切回厂家蓝牙需重启车机。与0.4.0签名不同，装之前须先卸载旧版",
    "apkUrl": "http://139.159.246.6/c/apps/carbt-takeover.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.carbt.takeover.png",
-   "versionCode": 4
+   "versionCode": 15
   },
   {
    "name": "GKUI19蓝牙管理",
@@ -60,7 +60,7 @@
    "sha256": "c7f978df8e011786af60233fe144730cc6a96d8eb350edf81349ce10bfd20b0e",
    "certSha256": "654ec9d3fcb41fde441c06a886190669e3de09371ba9f31b76ca2b16ee8aadca",
    "category": "互联",
-   "desc": "GKUI19专属：厂家蓝牙与安卓5.1原生蓝牙一键切换，可设开机自动执行默认选项，重启不用手动再切。需root授权；与车机蓝牙接管0.4.0二选一，别同时切换",
+   "desc": "GKUI19专属：厂家蓝牙与安卓5.1原生蓝牙一键切换，可设开机自动执行默认选项，重启不用手动再切。需root授权；与车机蓝牙接管二选一，别同时切换",
    "apkUrl": "http://139.159.246.6/c/apps/btfix.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.binyue.btfix.png",
    "versionCode": 4
