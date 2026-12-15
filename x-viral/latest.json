@@ -1,10 +1,10 @@
 {
   "daily": {
-    "run_at": "2026-12-15T08:58:00+08:00",
-    "round": "早轮补跑",
+    "run_at": "2026-12-15T20:21:00+08:00",
+    "round": "晚轮补跑",
     "scanned_accounts": 16,
     "pool_accounts": 16,
-    "new_posts": 6,
+    "new_posts": 4,
     "note": "定时轮重试3次仍403补跑成功；未登录主页每号仅可见最近数条"
   },
   "hot_posts": [
@@ -12,73 +12,49 @@
       "author": "CZ",
       "handle": "cz_binance",
       "category": "币圈",
-      "posted": "约14小时前(抓取时)",
-      "summary": "引用自己2022年12月预言帖，称两条已应验、一条在路上",
-      "replies": "781",
-      "reposts": "1377",
-      "likes": "15036",
-      "views": "1245322",
-      "url": "https://x.com/cz_binance/status/2132418915561283850"
+      "posted": "约3小时前(抓取时)",
+      "summary": "BNB Chain后量子密码测试网devnet-3已上线",
+      "replies": "143",
+      "reposts": "123",
+      "likes": "903",
+      "views": "206316",
+      "url": "https://x.com/cz_binance/status/2132727118636929167"
     },
     {
       "author": "CZ",
       "handle": "cz_binance",
       "category": "币圈",
-      "posted": "约14小时前(抓取时)",
-      "summary": "称比特币已成为美国官方储备资产",
-      "replies": "453",
-      "reposts": "817",
-      "likes": "8706",
-      "views": "683765",
-      "url": "https://x.com/cz_binance/status/2132417765940314564"
-    },
-    {
-      "author": "另一面",
-      "handle": "OtherSideBJ",
-      "category": "宏观美股",
-      "posted": "约14小时前(抓取时)",
-      "summary": "转述马斯克：1平方英里储能电池设施可解决美国全部用电",
-      "replies": "24",
-      "reposts": "91",
-      "likes": "1085",
-      "views": "157957",
-      "url": "https://x.com/OtherSideBJ/status/2132415039441371558"
-    },
-    {
-      "author": "何一",
-      "handle": "heyibinance",
-      "category": "币圈",
-      "posted": "约14小时前(抓取时)",
-      "summary": "引用CZ预言帖调侃预言家",
-      "replies": "316",
-      "reposts": "88",
-      "likes": "656",
-      "views": "71973",
-      "url": "https://x.com/heyibinance/status/2132417140557259113"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约15小时前(抓取时)",
-      "summary": "宣布WBTC已在TRON上线",
-      "replies": "66",
-      "reposts": "19",
-      "likes": "154",
-      "views": "59253",
-      "url": "https://x.com/justinsuntron/status/2132402364078014673"
+      "posted": "约37分钟前(抓取时)",
+      "summary": "回应治癌目标被AI黑客利用，希望受害者拿回资金",
+      "replies": "110",
+      "reposts": "144",
+      "likes": "1269",
+      "views": "152795",
+      "url": "https://x.com/cz_binance/status/2132763536575975759"
     },
     {
       "author": "数字生命卡兹克",
       "handle": "Khazix0918",
       "category": "AI中文",
-      "posted": "约23小时前(抓取时)",
-      "summary": "长文：GPT-6.3 Astra图像与视频生成全面进化",
-      "replies": "54",
-      "reposts": "45",
-      "likes": "301",
-      "views": "56233",
-      "url": "https://x.com/Khazix0918/status/2132291944424558742"
+      "posted": "约6小时前(抓取时)",
+      "summary": "称真正的天才可以完全不讲道理，引用圆明园复原帖",
+      "replies": "181",
+      "reposts": "169",
+      "likes": "1925",
+      "views": "98189",
+      "url": "https://x.com/Khazix0918/status/2132708501223047503"
+    },
+    {
+      "author": "孙宇晨",
+      "handle": "justinsuntron",
+      "category": "币圈",
+      "posted": "约5小时前(抓取时)",
+      "summary": "称DeepSeek也来X发帖了",
+      "replies": "35",
+      "reposts": "7",
+      "likes": "121",
+      "views": "51424",
+      "url": "https://x.com/justinsuntron/status/2132720948715970673"
     }
   ],
   "meta": {
@@ -91,7 +67,7 @@
       "window": "近36小时帖子"
     },
     "title": "X 中文AI+币圈爆款账号池 · 每日数据",
-    "updated_at": "2026-12-15T08:58:00+08:00",
+    "updated_at": "2026-12-15T20:21:00+08:00",
     "usage_note": "给 AI 做帖子用：引用数字时注明数据时点 updated_at；数字为抓取时页面显示值（如 21万），不要自行换算成精确数；帖子要点为概括，写稿引用原文请打开 url 核对。"
   },
   "pool": [
