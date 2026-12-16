@@ -1,134 +1,13 @@
 {
   "daily": {
-    "run_at": "2026-12-16T09:00:00+08:00",
-    "round": "早轮补跑",
+    "run_at": "2026-12-16T20:14:00+08:00",
+    "round": "晚轮补跑",
     "scanned_accounts": 16,
     "pool_accounts": 16,
-    "new_posts": 10,
-    "note": "定时轮重试3次仍403补跑成功；未登录主页每号仅可见最近数条"
+    "new_posts": 0,
+    "note": "定时轮重试3次仍403补跑成功；本轮无新入选"
   },
-  "hot_posts": [
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约13小时前(抓取时)",
-      "summary": "称下一个目标是攻克癌症，与HUMAIN、YZi Labs推进AI肿瘤学计划",
-      "replies": "215",
-      "reposts": "953",
-      "likes": "8357",
-      "views": "463933",
-      "url": "https://x.com/cz_binance/status/2132803013488337037"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约16小时前(抓取时)",
-      "summary": "BNB Chain已上线PQC devnet-3，迈向抗量子基础设施",
-      "replies": "155",
-      "reposts": "159",
-      "likes": "1198",
-      "views": "280009",
-      "url": "https://x.com/cz_binance/status/2132759684977438829"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "Upbit上线BNB",
-      "replies": "107",
-      "reposts": "148",
-      "likes": "1473",
-      "views": "272421",
-      "url": "https://x.com/cz_binance/status/2132823438771527923"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "引用BNB L1并行EVM实现10万TPS",
-      "replies": "89",
-      "reposts": "69",
-      "likes": "918",
-      "views": "259466",
-      "url": "https://x.com/cz_binance/status/2132829398978216054"
-    },
-    {
-      "author": "CZ",
-      "handle": "cz_binance",
-      "category": "币圈",
-      "posted": "约11小时前(抓取时)",
-      "summary": "Upbit与BNB互动帖",
-      "replies": "129",
-      "reposts": "115",
-      "likes": "1204",
-      "views": "252364",
-      "url": "https://x.com/cz_binance/status/2132824096920809936"
-    },
-    {
-      "author": "宝玉",
-      "handle": "dotey",
-      "category": "AI中文",
-      "posted": "约4小时前(抓取时)",
-      "summary": "GPT-6.3 Astra在多项基准榜单刷新成绩",
-      "replies": "67",
-      "reposts": "110",
-      "likes": "743",
-      "views": "134063",
-      "url": "https://x.com/dotey/status/2132938973216788487"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约18小时前(抓取时)",
-      "summary": "DeepSeek-V4-Flash支持1M上下文与工具调用",
-      "replies": "42",
-      "reposts": "7",
-      "likes": "164",
-      "views": "88198",
-      "url": "https://x.com/justinsuntron/status/2132724220883021841"
-    },
-    {
-      "author": "数字生命卡兹克",
-      "handle": "Khazix0918",
-      "category": "AI中文",
-      "posted": "约20小时前(抓取时)",
-      "summary": "长文称GPT-6.3 Astra离AGI只差一步",
-      "replies": "86",
-      "reposts": "64",
-      "likes": "549",
-      "views": "62309",
-      "url": "https://x.com/Khazix0918/status/2132687416939204944"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约16小时前(抓取时)",
-      "summary": "TRC-3009多重签名已在TRON测试网启用",
-      "replies": "47",
-      "reposts": "24",
-      "likes": "97",
-      "views": "59390",
-      "url": "https://x.com/justinsuntron/status/2132747492038939093"
-    },
-    {
-      "author": "孙宇晨",
-      "handle": "justinsuntron",
-      "category": "币圈",
-      "posted": "约18小时前(抓取时)",
-      "summary": "DeepSeek帖英文版",
-      "replies": "50",
-      "reposts": "21",
-      "likes": "90",
-      "views": "52579",
-      "url": "https://x.com/justinsuntron/status/2132724684345205133"
-    }
-  ],
+  "hot_posts": [],
   "meta": {
     "cadence": "每天两轮约 08:38 与 19:38 (Asia/Shanghai) 更新，首轮正式扫 2026-12-13 早上",
     "data_kind": "daily",
@@ -139,7 +18,7 @@
       "window": "近36小时帖子"
     },
     "title": "X 中文AI+币圈爆款账号池 · 每日数据",
-    "updated_at": "2026-12-16T09:00:00+08:00",
+    "updated_at": "2026-12-16T20:14:00+08:00",
     "usage_note": "给 AI 做帖子用：引用数字时注明数据时点 updated_at；数字为抓取时页面显示值（如 21万），不要自行换算成精确数；帖子要点为概括，写稿引用原文请打开 url 核对。"
   },
   "pool": [
