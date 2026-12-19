@@ -47,7 +47,7 @@
    "sha256": "e44cbab024fa42a3f777f4710bfcaed6de4248c4218218fc7828ffe2c78e1a69",
    "certSha256": "2ead501712b67a1d6c39ad3372ebaf33012d2d3e13511671cc8487a0fd89468c",
    "category": "互联",
-   "desc": "把厂家蓝牙切换到安卓原生蓝牙，内置GKUI19（安卓5.1）车型配置，带App内蓝牙配对。需root授权，先跑通用探测（只读）看结论再切换；切换约10-30秒，失败自动回滚，切回厂家蓝牙需重启车机。与0.4.0签名不同，装之前须先卸载旧版",
+   "desc": "把厂家蓝牙切换到安卓原生蓝牙，内置GKUI19（安卓5.1）车型配置，带App内蓝牙配对。需root授权，先跑通用探测（只读）看结论再切换；切换约10-30秒，失败自动回滚，切回厂家蓝牙需重启车机。与0.4.0签名不同，装之前须先卸载旧版；与GKUI19蓝牙管理二选一，别同时切换。",
    "apkUrl": "http://139.159.246.6/c/apps/carbt-takeover.apk",
    "iconUrl": "http://139.159.246.6/c/icons/com.carbt.takeover.png",
    "versionCode": 15
@@ -65,5 +65,7 @@
    "iconUrl": "http://139.159.246.6/c/icons/com.binyue.btfix.png",
    "versionCode": 4
   }
- ]
+ ],
+ "seq": 166,
+ "updatedAt": 1797682208391
 }
