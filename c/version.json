@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "蓝牙补丁一键部署/还原：只备份gocsdk原文件+权限属主SELinux上下文，指纹校验，失败自动还原", "sha256": "d5f78c1fe361d9513b85fc176e12f8542e5a9ada002c68eb4f8e8ddb25bec475", "size": 521208, "versionCode": 186, "versionName": "1.3.171"}
+{"apkUrl": "c.apk", "changelog": "网络优化：市场下载默认走https快通道（实测约1.9MB/s，直连仅237KB/s），失败自动切直连兜底；清单地址全升https", "sha256": "ae56a3842725bb66267a9b820f1f7e4194f77090a44e93c767e7b3b8cd4bfe63", "size": 525304, "versionCode": 187, "versionName": "1.3.172"}
