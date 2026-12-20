@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "CarUp VPN权限入口恢复常驻+通用VPN权限批复：CarUp页扫描所有需要VPN权限的软件逐个批复/撤销或全部批复，状态卡显示授权状态，市场装完CarUp提示授权", "sha256": "4ac6504779981cbd56bd837a6828bd52fca930d29f9c960dd64f35223173b17e", "size": 529400, "versionCode": 188, "versionName": "1.3.173"}
+{"apkUrl": "c.apk", "changelog": "壁纸在线搜图修复:加密连不上自动切直连兜底(列表/缩略图/预览/设壁纸全通路);同类排查补齐市场图标与校时直连兜底;失败提示明确原因", "sha256": "d14bdf4444611cdf734ae525afbfc50971ff65b8f4b93b0fc85490ca065b07f9", "size": 529400, "versionCode": 189, "versionName": "1.3.174"}
