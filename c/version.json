@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "顶部信息栏单行压缩、右上角完整显示；市场/更新加直连兜底源修清单拉取失败", "sha256": "95b86d11e79d8283cfd31c14112d6fae6bc17202264e7abea1b14e9bccbf4a20", "size": 504824, "versionCode": 183, "versionName": "1.3.168"}
+{"apkUrl": "c.apk", "changelog": "内置ISRG根证书合并信任库，修安卓5.1旧根库验不过https链致报告/备份发不出；报告仍https-only不走明文", "sha256": "d6feba96b35bcd479946e0535543d6d9243d8ab68c0b39bd6fd3fe0e55e0e191", "size": 508920, "versionCode": 184, "versionName": "1.3.169"}
