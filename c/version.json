@@ -1,1 +1,1 @@
-{"apkUrl": "c.apk", "changelog": "壁纸高清修复:预览不再采样成360p(3440宽图曾降860x360),预览即1920x720成品;裁切区域解码ARGB8888去色带+分步缩小;设/存JPEG97;缩略图升360档ARGB;列表高分辨率优先", "sha256": "7a8c96520ba92bbacea078b064fc59b41b541e03be20617edfaff6dbb9b15478", "size": 529400, "versionCode": 192, "versionName": "1.3.177"}
+{"apkUrl": "c.apk", "changelog": "壁纸高清:预览不再360p即1920x720成品,区域解码ARGB去色带JPEG97,缩略图升档,高分辨率优先;退出清数据:缓存/壁纸预览与已加载图/下载残留/市场缓存/日志全清,只保留设置与还原备份,启动兜底清残留", "sha256": "5a1fbd5668482bbcc1b587288f9dde77280572406d571c0444de9a2d8a0364af", "size": 533496, "versionCode": 193, "versionName": "1.3.178"}
